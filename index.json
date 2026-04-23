@@ -2,8 +2,13 @@
     "formatVersion": 1,
     "packages": [
         {
+            "name": "Ely.by Authlib",
+            "sha256": "00ca9048960fe3ad1edb8bb65266830b8b8852780f5e7ac67799e8fd9c9e2ad3",
+            "uid": "by.ely.authlib"
+        },
+        {
             "name": "Java Runtimes",
-            "sha256": "e7a259955f3692a801214831b35d878ddfc2c545dcb861953336e3d997b416da",
+            "sha256": "bfc5579fb442e4a4599c0995c6e082c5d47331ab00298c19fac8e5b996ee18fa",
             "uid": "com.azul.java"
         },
         {
@@ -17,48 +22,53 @@
             "uid": "com.mumfrey.liteloader"
         },
         {
+            "name": "authlib-injector",
+            "sha256": "256517a885f5d59f9516512d19d4508024798956078def09112cf31d5c4e7767",
+            "uid": "moe.yushi.authlibinjector"
+        },
+        {
             "name": "Java Runtimes",
-            "sha256": "038a7f276c6211c4642105e9cf5e9e60c6fd3d1d0e3bd8e503f6a9c91746868b",
+            "sha256": "ccedccec1bf0edac733dcd0becf39dfbe10c4d8f22df425c095a15415eda81ee",
             "uid": "net.adoptium.java"
         },
         {
             "name": "Fabric Loader",
-            "sha256": "4cf7c5f75a0d78c4c32979f3aabc37cb9996b48f89119225101e9cadebc7aa72",
+            "sha256": "874a1d161517b8d1be0ed188c0798c2f06d9ad9e32a3b2499007bdbcc16a0c0a",
             "uid": "net.fabricmc.fabric-loader"
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "e1965b258eb728437b2095a7b766ff87b843d00537e12f42dc2bce897edc1974",
+            "sha256": "b957b9a0679979a7228ac9f8bae6beb27f408a7a103f080d2af9dad3a7e71a9a",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "2546dfc1bc38fd67d15a3b27604938199d1d8c81145be3fd9a9bac1656f658c3",
+            "sha256": "3c87f8b5241561d894a013ab224bf30750172fcf9beccf28e9aea143d703a214",
             "uid": "net.minecraft"
         },
         {
             "name": "Java Runtimes",
-            "sha256": "5f2b011b30ce1e6e1a7f88ec264dc00d52dae8586154e60855fcb9978ebc123d",
+            "sha256": "67ead80f826c438674cf3b338a2f25cbdeba32f94d2d65abf30ca2e16d8c69d5",
             "uid": "net.minecraft.java"
         },
         {
             "name": "Forge",
-            "sha256": "24edfa72335626b0540da3fc173f8c7da13b7f5c4b24c8282cb8e6e3045cdc5f",
+            "sha256": "7dc57a0f709dd04472ff4d680815c2c9477b24a92ba6db70e4f7e0108fe0b6c6",
             "uid": "net.minecraftforge"
         },
         {
             "name": "NeoForge",
-            "sha256": "52542cadf8d11132af1bed9f5a26a3a5d20a638677d0eb25e375f149ec3023b7",
+            "sha256": "163a111948632fed0de8f53c4e13db2b890b53aec8754db768d28980ea77325c",
             "uid": "net.neoforged"
         },
         {
             "name": "LWJGL 2",
-            "sha256": "7dc0a929111cd32af3bc39b4bb68ec38d34f92b6310953a62bc0dffa47535585",
+            "sha256": "05c84bfecbd5f4763215bdc72c958b59babb113b2900843ea003c9da3406b6c1",
             "uid": "org.lwjgl"
         },
         {
             "name": "LWJGL 3",
-            "sha256": "99d24d27159a59dcad34825ff5cf32df3d621d9865a2a8ccfe2cb2236834d0ca",
+            "sha256": "5424596c09e21d9615eb444cc17325165fb014402003e1d800a89c8ae778d59c",
             "uid": "org.lwjgl3"
         },
         {
