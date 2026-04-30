@@ -28,7 +28,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "763ad63463c607597db9cbc5f2948dd193a35cdf63384228712673e024fc8704",
+            "sha256": "d17a309d124dcd2e023f60644eca614ba7f6af6785913e9b6268f9f9e33cacbd",
             "uid": "net.adoptium.java"
         },
         {
@@ -48,7 +48,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "36efb859d5477e2b1f49c36f734080ccdeee325339340cdb6fd7b1a6654dc314",
+            "sha256": "9128c7636b093ae091b23091ba5ac3c0e48405814abed07328bb8c7318ea27ea",
             "uid": "net.minecraft.java"
         },
         {
@@ -58,7 +58,7 @@
         },
         {
             "name": "NeoForge",
-            "sha256": "95e28b4d0dce356026fb7eeb919b6a0c3f72e39ec05698dbab4c3c52a0443fdc",
+            "sha256": "2944ee94ddb1e4a82702e66380aa68f983087cca2b4084488a07832bec2ac72b",
             "uid": "net.neoforged"
         },
         {
