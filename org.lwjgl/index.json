@@ -10,8 +10,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2015-10-14T13:25:14+00:00",
-            "sha256": "c7279f237d816c9ea66992c988d4b7989cfd56dd05b8555e79ce46fde1908354",
+            "releaseTime": "2015-11-12T12:11:47+00:00",
+            "sha256": "5634417c603e9f1b91c59cc2a5a8676831f7a95a7da59ca682c0f8014e95c813",
             "type": "release",
             "version": "2.9.4-nightly-20150209",
             "volatile": true
@@ -23,8 +23,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2015-01-30T11:58:24+00:00",
-            "sha256": "12304aa2ed4b4359fa5346cdecc18a31441feefe99b8cd85e9309cfd6fd6b3e8",
+            "releaseTime": "2015-01-26T15:03:24+00:00",
+            "sha256": "43c665cc90517954a3d9a671eee783d226de9f7335e104f7c6a25e1f390dae22",
             "type": "release",
             "version": "2.9.3",
             "volatile": true
@@ -36,8 +36,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2015-01-15T16:44:33+00:00",
-            "sha256": "d7a3fe7244e02b9b9fd3c5118989b102166ba3b6d730993b46323aae4bc6e520",
+            "releaseTime": "2014-02-06T14:30:17+00:00",
+            "sha256": "19314e2a4924e65bdc6d9f150a1b7b1663b311b90ea4e517a3c4209707292736",
             "type": "release",
             "version": "2.9.1",
             "volatile": true
@@ -49,8 +49,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2013-12-05T14:34:41+00:00",
-            "sha256": "66ca3519de67cfdd1ee8c96d73570a25ce1c969847eb27a20e34e6f9f174e0bb",
+            "releaseTime": "2013-12-06T13:55:34+00:00",
+            "sha256": "549d6ee6e0c13f861b13d043ba84aa3110cb5c6bba8ce86a9fbd53480a93d0d5",
             "type": "release",
             "version": "2.9.1-nightly-20131120",
             "volatile": true
@@ -62,8 +62,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2013-06-20T15:23:37+00:00",
-            "sha256": "97c25bf0c3a963d22361c893cef2aea1e6b44e3c7a72ba8dce98fe1cb0fffc52",
+            "releaseTime": "2013-09-27T12:15:58+00:00",
+            "sha256": "86eb037a9336fa0faa16d9b9f3d3739ba49f961c94e34ef7d8fa672e70297c63",
             "type": "release",
             "version": "2.9.0",
             "volatile": true
