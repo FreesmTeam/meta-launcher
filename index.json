@@ -53,7 +53,7 @@
         },
         {
             "name": "Forge",
-            "sha256": "9d9ccb875dff914a4a131e8644abf7311b7d7c9d119756f1eb0494c3eea25243",
+            "sha256": "c65b66228ac6d05bcb6fb0d9c4c70a62c395c1824a0e7adeb4fa421cc1c8b5ee",
             "uid": "net.minecraftforge"
         },
         {
@@ -73,7 +73,7 @@
         },
         {
             "name": "Quilt Loader",
-            "sha256": "6caf22d1c8d6403865ef2d685e8772493898ada1bd5d4fe632ba7e9431eca00a",
+            "sha256": "33d128d548f81fd83c62e94ce66138c06f743081a87c05b4008c92225b2b7f9e",
             "uid": "org.quiltmc.quilt-loader"
         }
     ]
