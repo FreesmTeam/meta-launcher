@@ -73,7 +73,7 @@
         },
         {
             "name": "Quilt Loader",
-            "sha256": "e132c1b09c541915d25cba2d8a8c5bb7a982e9648d56286586deec420f1023f6",
+            "sha256": "6caf22d1c8d6403865ef2d685e8772493898ada1bd5d4fe632ba7e9431eca00a",
             "uid": "org.quiltmc.quilt-loader"
         }
     ]
