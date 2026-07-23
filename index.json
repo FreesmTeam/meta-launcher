@@ -8,7 +8,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "94edb1409c5f05c0a116dddef7a29beb405531d3960151b10ad6948bb2fdfce2",
+            "sha256": "7761da982b1160c750b11edf9d45018dab63bce23debce1c4d2ff7151cfea5b6",
             "uid": "com.azul.java"
         },
         {
@@ -38,27 +38,27 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "3e335abf3a8d13fd50086228309db81532102b5e292b5ea45691f2fdde1e21dd",
+            "sha256": "c187727ef3c25c996c1984409115bbbca3f39e60f830b7072b6c71d3f0b79689",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "83dfc9210a58d0864afe25836327a1440eee09644f4f6c0f91a85b44a1362783",
+            "sha256": "6b3d16ddf47422a3a4e6fa34a755325a3d5e23c362b49cb2ce27e8ea64e0f7ba",
             "uid": "net.minecraft"
         },
         {
             "name": "Java Runtimes",
-            "sha256": "7ac306c5222edb0eb8d93e0bf5d7d04e980187aa9ed9abff71d95b0c842781e4",
+            "sha256": "12f46edf3701dcd5c48ceb185e51cae5d1ad10a7ddb2f814ac1ece2e59d4ddd7",
             "uid": "net.minecraft.java"
         },
         {
             "name": "Forge",
-            "sha256": "8191fcae388941ff08c07ab44bd6423de40c0537c0e2b0e757b728de6a1e91c7",
+            "sha256": "6818b7a8f0e0f38112eb9326c34e78167de5760cedc3fff63839c6e725ff5077",
             "uid": "net.minecraftforge"
         },
         {
             "name": "NeoForge",
-            "sha256": "d385d2e1b97dae0a7bb35ed4c0db8fc2ba570f4a536caadd94de3a4cfef2af33",
+            "sha256": "5efd8626579e322fb4882c98fa8a37e2db2d2f07bd71535f78ed6ec50451a1f4",
             "uid": "net.neoforged"
         },
         {
@@ -68,7 +68,7 @@
         },
         {
             "name": "LWJGL 3",
-            "sha256": "013e10b90a0bc8f3b13b6ac72f401c28615da6e35c0df7c3a8d9c80eb20a7f9b",
+            "sha256": "d8b765783c08286c06b1121a4db111b14c177932e2c45afe44775af922cefa09",
             "uid": "org.lwjgl3"
         },
         {
