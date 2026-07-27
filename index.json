@@ -28,7 +28,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "bd07d4c65934af932d8617bd88ed665bbd588ac40d0c2ba150a2b146124c10df",
+            "sha256": "43510de719f6e81bb41cb7eed629a4b670ee7dccc4f5d37596e460cd5744ab10",
             "uid": "net.adoptium.java"
         },
         {
@@ -53,7 +53,7 @@
         },
         {
             "name": "Forge",
-            "sha256": "3a08bba50084b4d57b887d7132ac95d2e29585519fc41066c650d1644b0c708a",
+            "sha256": "4118fff2a7c6113b70e97d9bb14a64b2c76c42b2c27df071d873317f6d150957",
             "uid": "net.minecraftforge"
         },
         {
