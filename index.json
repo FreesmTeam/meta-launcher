@@ -28,7 +28,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "e2c3150cdf32f16be4901cc5a3c66a3f81bd3431336ce1fb0782942d93268194",
+            "sha256": "ffb6f9e36e76dfcd36af58d7024bfb99a8958bce6ec555580109db19bc08d84e",
             "uid": "net.adoptium.java"
         },
         {
@@ -38,7 +38,7 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "2c7ef45da8217efd34e8fdb057a50c1e4bd45e90bb16254a6ed371df0274c2d1",
+            "sha256": "81ad9cb55f223491a0e4fd14edfaf8904723db394e0dc5b175275ecbba123dd5",
             "uid": "net.fabricmc.intermediary"
         },
         {
@@ -58,7 +58,7 @@
         },
         {
             "name": "NeoForge",
-            "sha256": "9e685f78cdfd6ead24b8945b92f5a7eb5c24054393e77d4f831c11848215bbd2",
+            "sha256": "a631c065b17d5f0f5f68d5f4866a70832090ff8a2e1c49012f6b192ba5ecedc1",
             "uid": "net.neoforged"
         },
         {
