@@ -1279,14 +1279,14 @@
         },
         {
             "recommended": true,
-            "releaseTime": "2025-06-30T14:05:34+00:00",
+            "releaseTime": "2025-06-30T14:05:33+00:00",
             "requires": [
                 {
                     "equals": "1.21.7",
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "4cd8a4780b1027539442249b811c87dc2324c016416f5c0172d6440751fbe5d8",
+            "sha256": "7a034a66722bc351c662dbfe79bb80117022e336f741cd96c50e9035704f15fc",
             "type": "release",
             "version": "1.21.7",
             "volatile": true
@@ -2119,14 +2119,14 @@
         },
         {
             "recommended": true,
-            "releaseTime": "2024-08-08T14:40:47+00:00",
+            "releaseTime": "2024-08-08T14:40:46+00:00",
             "requires": [
                 {
                     "equals": "1.21.1",
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "91b425028d9353f02f0e0ec5a154bfc15851a3ca116feaa49c97397c17f9d37e",
+            "sha256": "cb046a9df448b90f734fcab563bd3667f36965f05f6fbf204d44a1bdbbc4fcc2",
             "type": "release",
             "version": "1.21.1",
             "volatile": true
@@ -2917,14 +2917,14 @@
         },
         {
             "recommended": true,
-            "releaseTime": "2023-09-21T15:08:10+00:00",
+            "releaseTime": "2023-09-21T15:08:09+00:00",
             "requires": [
                 {
                     "equals": "1.20.2",
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "87aac307c81708f479ea2be6c3c0f934aaf053bc092b959624f76a9bb8ee3e66",
+            "sha256": "b918e06bbe7c076a73c5f3914c85c09e7daf7af20c3b942c0782a4b04f78d06b",
             "type": "release",
             "version": "1.20.2",
             "volatile": true
@@ -3071,14 +3071,14 @@
         },
         {
             "recommended": true,
-            "releaseTime": "2023-06-12T14:22:17+00:00",
+            "releaseTime": "2023-06-12T14:22:16+00:00",
             "requires": [
                 {
                     "equals": "1.20.1",
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "acfb8d54d9573800613e9bb98391c84d56ea4b4014d22b77aade909ee9f26a86",
+            "sha256": "3b4ff10961008731373763c4443174b90f2f35d27ffda999dd8faf7e2846b44a",
             "type": "release",
             "version": "1.20.1",
             "volatile": true
@@ -3099,14 +3099,14 @@
         },
         {
             "recommended": true,
-            "releaseTime": "2023-06-07T15:09:35+00:00",
+            "releaseTime": "2023-06-07T15:09:34+00:00",
             "requires": [
                 {
                     "equals": "1.20",
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "7d3538d4f8ec0dd8356cc7aa80d16c0d7e0ca9c35901b092966b77ac534f4449",
+            "sha256": "41c345455cc596a7281beac8e30c193ccd3cec06f8af2cab9caa8c39e2567450",
             "type": "release",
             "version": "1.20",
             "volatile": true
