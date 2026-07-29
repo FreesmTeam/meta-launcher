@@ -28,7 +28,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "715d40373fe3840423ddc29cf3c99a075124a4e19a576b61dea520cdca6620d7",
+            "sha256": "9440066a47a19301d97f2579a1f98299145e8a0cbc6378aeca3604df91f59464",
             "uid": "net.adoptium.java"
         },
         {
@@ -75,6 +75,11 @@
             "name": "Quilt Loader",
             "sha256": "33d128d548f81fd83c62e94ce66138c06f743081a87c05b4008c92225b2b7f9e",
             "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+            "name": "Loki",
+            "sha256": "7893e2e7bdd1e5f22163523d556cfc1d05080c03294ae7c32572ee0f9e90e18f",
+            "uid": "org.unmojang.loki"
         }
     ]
 }
