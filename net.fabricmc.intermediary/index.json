@@ -4471,14 +4471,14 @@
         },
         {
             "recommended": true,
-            "releaseTime": "2021-11-19T16:37:40+00:00",
+            "releaseTime": "2021-11-19T16:37:44+00:00",
             "requires": [
                 {
                     "equals": "1.18-pre5",
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "521b5f52986900a18b108d9226df5cd44c7ee9cd263cfd2ff6a1146f53afd5e0",
+            "sha256": "ab9e4f9f9253eb2fffc20e80de3032c88f9d53f302d990abada1a1b5df8c7991",
             "type": "release",
             "version": "1.18-pre5",
             "volatile": true
@@ -7134,6 +7134,20 @@
             "releaseTime": "2020-10-15T21:22:24+00:00",
             "requires": [
                 {
+                    "equals": "1.14.2 Pre-Release 3",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "89d65ed2ae7d3d561a0fd15e15c569e9024ade8b70fd0d899b407312539c5bb9",
+            "type": "release",
+            "version": "1.14.2 Pre-Release 3",
+            "volatile": true
+        },
+        {
+            "recommended": true,
+            "releaseTime": "2020-10-15T21:22:24+00:00",
+            "requires": [
+                {
                     "equals": "1.14.2 Pre-Release 4",
                     "uid": "net.minecraft"
                 }
@@ -7211,20 +7225,6 @@
             "sha256": "adf803730ce7a776122f3c8b1147e5a6936a020359459c6b97d596eb31285c76",
             "type": "release",
             "version": "1.14.1 Pre-Release 1",
-            "volatile": true
-        },
-        {
-            "recommended": true,
-            "releaseTime": "2020-10-15T21:21:38+00:00",
-            "requires": [
-                {
-                    "equals": "1.14.2 Pre-Release 3",
-                    "uid": "net.minecraft"
-                }
-            ],
-            "sha256": "cf719a172e0015ec1d518c4f8ed5e50d06922cda1fb73c82d8610f971830d426",
-            "type": "release",
-            "version": "1.14.2 Pre-Release 3",
             "volatile": true
         }
     ]

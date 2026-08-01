@@ -329,13 +329,13 @@
         },
         {
             "recommended": false,
-            "releaseTime": "2024-08-15T18:37:36+00:00",
+            "releaseTime": "2024-08-15T18:37:57+00:00",
             "requires": [
                 {
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "0c4ee0e49e2c84b3d5e7e545374072a92155c24b01350ed7deec80a8afb6a88b",
+            "sha256": "1fa48dca7f5aa32f57676297a563ea2263fdc3534bfa27c001744841d3134065",
             "type": "release",
             "version": "0.16.2"
         },
@@ -1133,13 +1133,13 @@
         },
         {
             "recommended": false,
-            "releaseTime": "2020-10-30T17:56:56+00:00",
+            "releaseTime": "2020-10-30T17:57:06+00:00",
             "requires": [
                 {
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "522818e74fc8da03a3cac2c0b0369592eab5b789ffe44074be3af803ba088f21",
+            "sha256": "0cdeb6f28eb05698d2b5a2cc9d76d24b17a231ef366968c1efe36e110e3efc14",
             "type": "release",
             "version": "0.10.6+build.214"
         },
