@@ -2789,13 +2789,13 @@
         },
         {
             "recommended": false,
-            "releaseTime": "2018-12-14T17:06:36+00:00",
+            "releaseTime": "2018-12-14T17:06:39+00:00",
             "requires": [
                 {
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "5e264a7cc78f5634b8a2225b4d9bfe820fd8edd82b915a89315e514da58892ac",
+            "sha256": "19c6f4ba1f5014b380bdfb9d69ce6c0f06b2a86fb4d99c34ec09ae9ff5f91c67",
             "type": "release",
             "version": "0.2.0.66"
         },
