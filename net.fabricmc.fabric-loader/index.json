@@ -269,13 +269,13 @@
         },
         {
             "recommended": false,
-            "releaseTime": "2024-10-10T15:53:58+00:00",
+            "releaseTime": "2024-10-10T15:52:38+00:00",
             "requires": [
                 {
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "3dda3c825d059f62d7165ff4e63e6ac496bc6cecab40228298032f8891c8c9ed",
+            "sha256": "219858d53eb902fef7bababf26f7baa04f917486a8636821df6e6f420c17578f",
             "type": "release",
             "version": "0.16.7"
         },
