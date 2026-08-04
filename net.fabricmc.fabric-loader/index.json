@@ -653,13 +653,13 @@
         },
         {
             "recommended": false,
-            "releaseTime": "2023-01-18T15:13:48+00:00",
+            "releaseTime": "2023-01-18T15:14:07+00:00",
             "requires": [
                 {
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "008ead11d5d8c976465296600cd7baa408554dfc64784a2f6115456266b79fc3",
+            "sha256": "2024a4b5bbb294b21610daf2a06d894235c075e9817a07f56daa2ddb2ac3b0ec",
             "type": "release",
             "version": "0.14.13"
         },

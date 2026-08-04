@@ -10,8 +10,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2026-07-21T11:45:42+00:00",
-            "sha256": "f417995bad2154962aa71b587400dd852bffb4288ca2564603a859e788a4dc4b",
+            "releaseTime": "2026-08-04T11:49:07+00:00",
+            "sha256": "1161943a8466788f875fbb33302cb5c0d5c9d3292acdf6c659af8d0d13fb938e",
             "type": "release",
             "version": "3.4.2",
             "volatile": true
