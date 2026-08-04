@@ -1237,14 +1237,14 @@
         },
         {
             "recommended": true,
-            "releaseTime": "2025-08-05T14:09:53+00:00",
+            "releaseTime": "2025-08-05T14:09:50+00:00",
             "requires": [
                 {
                     "equals": "25w32a",
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "8fb8f0a9a9f36c14ea38ee9a56b1313afd021b5ed7b17fb475dfc1b51a28a24f",
+            "sha256": "ac9f0d69d3566a06a400de01ab56fe53ee2acd0b13d787395a0d7f3353d475d0",
             "type": "release",
             "version": "25w32a",
             "volatile": true
@@ -1265,14 +1265,14 @@
         },
         {
             "recommended": true,
-            "releaseTime": "2025-07-17T14:34:42+00:00",
+            "releaseTime": "2025-07-17T14:34:38+00:00",
             "requires": [
                 {
                     "equals": "1.21.8",
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "f5f2196c08a7bfe20f5c8678a39c7cb2e923456c898ae4a9bf214318e41b2d45",
+            "sha256": "1a5c632b1a658f4f981056a8c9f32c50029f17e7caa30130af897f8bcd2af8c3",
             "type": "release",
             "version": "1.21.8",
             "volatile": true
