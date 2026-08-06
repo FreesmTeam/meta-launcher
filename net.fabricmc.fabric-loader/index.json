@@ -1325,13 +1325,13 @@
         },
         {
             "recommended": false,
-            "releaseTime": "2020-05-19T12:39:27+00:00",
+            "releaseTime": "2020-05-19T12:39:20+00:00",
             "requires": [
                 {
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "09651935dbee1ca94186c8fd824dcec6aeba77770474e1e3cfa35ce4151dfec6",
+            "sha256": "36ae30f8c864bc290ae41b3922af55442b963733f493e84085477c321ac9bce3",
             "type": "release",
             "version": "0.8.4+build.198"
         },

@@ -33,7 +33,7 @@
         },
         {
             "name": "Fabric Loader",
-            "sha256": "41df2faa608c1a6f7347eb7eb736eadc38d9ed0b4a9fe635602fbaca8bbb59ce",
+            "sha256": "24e6e31e44a20d29bda106fda7cf30de838a5f09cf499e4d0bf5e7bf7e838ce0",
             "uid": "net.fabricmc.fabric-loader"
         },
         {
@@ -58,7 +58,7 @@
         },
         {
             "name": "NeoForge",
-            "sha256": "f451553d150e60314eeabdaf039e3d694c0a055b3c45bc6a9e9f235ea9421aca",
+            "sha256": "3ffbc6b695ac73a994c5bbe0d7f0e42f68dd1b7b85c2ddfdae885062f326e4b4",
             "uid": "net.neoforged"
         },
         {
