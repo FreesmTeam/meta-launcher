@@ -33,7 +33,7 @@
         },
         {
             "name": "Fabric Loader",
-            "sha256": "41df2faa608c1a6f7347eb7eb736eadc38d9ed0b4a9fe635602fbaca8bbb59ce",
+            "sha256": "9915b75d123d9ad660e0f42938507914bdcdd38b4b360528593c6e6f09e2cbb0",
             "uid": "net.fabricmc.fabric-loader"
         },
         {
