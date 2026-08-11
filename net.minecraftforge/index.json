@@ -4,6 +4,18 @@
     "uid": "net.minecraftforge",
     "versions": [
         {
+            "recommended": false,
+            "releaseTime": "2026-08-11T05:00:12+00:00",
+            "requires": [
+                {
+                    "equals": "26.2",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "fcd1f6a6224ec1e6e27e52cb647c99622ff4ecd1edb22bf45391f1175726b9b4",
+            "version": "65.1.1"
+        },
+        {
             "recommended": true,
             "releaseTime": "2026-08-05T18:20:47+00:00",
             "requires": [
