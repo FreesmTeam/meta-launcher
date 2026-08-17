@@ -23,7 +23,7 @@
         },
         {
             "name": "authlib-injector",
-            "sha256": "fa0907552dce41b73e481fb70d64ac6fbe49154a184a7ec52d8638ad0c9894a1",
+            "sha256": "b0d8306c0d9d6ea4c5290151e85ea9a000796f8c14b14d2bcddae2db225b8579",
             "uid": "moe.yushi.authlibinjector"
         },
         {
@@ -78,7 +78,7 @@
         },
         {
             "name": "Loki",
-            "sha256": "3beeac4321d3affa2999556daa84215c7272f53bc033de1512da1e8d94961c5b",
+            "sha256": "e2c91617e8a9b3fdc6dc0270e02a565c6125352de9fbea5c01bad468d8f70af7",
             "uid": "org.unmojang.loki"
         }
     ]

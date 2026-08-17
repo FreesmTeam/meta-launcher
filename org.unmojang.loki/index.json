@@ -4,7 +4,7 @@
     "uid": "org.unmojang.loki",
     "versions": [
         {
-            "recommended": true,
+            "recommended": false,
             "releaseTime": "2026-08-17T03:47:47+00:00",
             "sha256": "deda28fa3abafcc73650defb985e0bff465dd4fa5cf68176fab1872c88b60486",
             "type": "release",
