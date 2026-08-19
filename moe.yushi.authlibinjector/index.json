@@ -4,7 +4,7 @@
     "uid": "moe.yushi.authlibinjector",
     "versions": [
         {
-            "recommended": false,
+            "recommended": true,
             "releaseTime": "2026-07-11T17:14:13+00:00",
             "sha256": "f9831551d46d0c464bd0b79c73247e91b84d5f73c51992f25db19ddf87eb7779",
             "type": "release",

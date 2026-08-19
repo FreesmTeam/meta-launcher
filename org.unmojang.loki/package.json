@@ -1,6 +1,8 @@
 {
     "formatVersion": 1,
     "name": "Loki",
-    "recommended": [],
+    "recommended": [
+        "2.6.4"
+    ],
     "uid": "org.unmojang.loki"
 }

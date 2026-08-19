@@ -8,7 +8,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "7761da982b1160c750b11edf9d45018dab63bce23debce1c4d2ff7151cfea5b6",
+            "sha256": "1faca163b1528fc812989ca874a32d73fca30cff2b529cf0db79d1288a9e3623",
             "uid": "com.azul.java"
         },
         {
@@ -23,7 +23,7 @@
         },
         {
             "name": "authlib-injector",
-            "sha256": "b0d8306c0d9d6ea4c5290151e85ea9a000796f8c14b14d2bcddae2db225b8579",
+            "sha256": "fa0907552dce41b73e481fb70d64ac6fbe49154a184a7ec52d8638ad0c9894a1",
             "uid": "moe.yushi.authlibinjector"
         },
         {
@@ -38,27 +38,27 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "1f17feed586d43ced780471083305a98bcf06d6c1704f300f3c58402e236d241",
+            "sha256": "fb4bec74db6a8504bcf76160cffa8bba10fc29a00eda639e9da5bcd38d13b6d1",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "418424080f395a66cf1cb7fb5fcc966460e8285e002976b772fb05506ada008e",
+            "sha256": "08f9a81a960eed77f023a9960d78545ecbfbfbe0aaa2a0b93ff8b4e227ac35e8",
             "uid": "net.minecraft"
         },
         {
             "name": "Java Runtimes",
-            "sha256": "b1585765171f99b9295a1694a33c4c239a6da531653116222589cc1ae930b9cf",
+            "sha256": "2f48bdb17ad32845ae73dde0475dfd71ee07bf67395362e519187d35f9efef36",
             "uid": "net.minecraft.java"
         },
         {
             "name": "Forge",
-            "sha256": "f32eb9c048c14bec84a0f4ca162d7c99e84193151b38c40e287f09bdc47d187c",
+            "sha256": "4bcf61e19bc3990fdcdfb3fab53f72400ccec0ba6b2a422c01c9e855ebb74495",
             "uid": "net.minecraftforge"
         },
         {
             "name": "NeoForge",
-            "sha256": "32634661dc0e5eee902bdb768cd21dacb0e416ceb7e2d843f2c8a755fb2fed14",
+            "sha256": "c0d79f2875bbc0eec4e544a185d846ba53bd8b433377f7eed8e7c92c3b744be4",
             "uid": "net.neoforged"
         },
         {
@@ -68,7 +68,7 @@
         },
         {
             "name": "LWJGL 3",
-            "sha256": "a90a1714b5d00d932b6e7181c9b03937fb485b302047ed0eb7e4ffc53fd03257",
+            "sha256": "63a4c30d4da65cf4e44e6e3dd0b0a6c3860ac38bf9f3b79b79b45c5d485c9e16",
             "uid": "org.lwjgl3"
         },
         {
@@ -78,7 +78,7 @@
         },
         {
             "name": "Loki",
-            "sha256": "e2c91617e8a9b3fdc6dc0270e02a565c6125352de9fbea5c01bad468d8f70af7",
+            "sha256": "3beeac4321d3affa2999556daa84215c7272f53bc033de1512da1e8d94961c5b",
             "uid": "org.unmojang.loki"
         }
     ]
