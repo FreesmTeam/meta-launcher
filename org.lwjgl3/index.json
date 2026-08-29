@@ -10,6 +10,19 @@
                 }
             ],
             "recommended": false,
+            "releaseTime": "2026-08-25T12:53:43+00:00",
+            "sha256": "29852608b9c8aec324636d0b3c42ae0f2b8e2744879708297fbe75981d875e33",
+            "type": "release",
+            "version": "3.4.3",
+            "volatile": true
+        },
+        {
+            "conflicts": [
+                {
+                    "uid": "org.lwjgl"
+                }
+            ],
+            "recommended": false,
             "releaseTime": "2026-08-04T11:49:07+00:00",
             "sha256": "ce1070fc14cd8181f5cef83b4362d45b1a8dc837cf04b1d1d98ba684213d0de2",
             "type": "release",
