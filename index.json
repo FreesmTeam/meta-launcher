@@ -58,7 +58,7 @@
         },
         {
             "name": "NeoForge",
-            "sha256": "9f5260b8f08904adc8ab24b2997d8e71263f365ed73bacef59f790dd9665057d",
+            "sha256": "80511e7870c4a501c5eeb0e6d45505cdb0d1eef88d40760472a387f09af8c814",
             "uid": "net.neoforged"
         },
         {
@@ -73,7 +73,7 @@
         },
         {
             "name": "Quilt Loader",
-            "sha256": "4fcd8c6aa726834fd04782eae7460d2397668399f37027af7a8a2d55bfdb10ed",
+            "sha256": "269c163aba872084296d1b1cc814a8f835caab4072e76fd5b01d72971332f78f",
             "uid": "org.quiltmc.quilt-loader"
         },
         {
