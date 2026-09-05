@@ -5,6 +5,13 @@
     "versions": [
         {
             "recommended": true,
+            "releaseTime": "2026-09-05T14:46:28+00:00",
+            "sha256": "61d2e5f3934103ab5941c7282cff3b61292684b93efa20d200c46710cd63f66c",
+            "type": "release",
+            "version": "2.6.5"
+        },
+        {
+            "recommended": false,
             "releaseTime": "2026-08-17T03:47:47+00:00",
             "sha256": "deda28fa3abafcc73650defb985e0bff465dd4fa5cf68176fab1872c88b60486",
             "type": "release",
