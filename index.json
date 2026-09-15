@@ -8,7 +8,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "1faca163b1528fc812989ca874a32d73fca30cff2b529cf0db79d1288a9e3623",
+            "sha256": "fa74c0bb2cbbaebe935a3fb255a332ec4afd5918d6327212b23a2b3cd382fa84",
             "uid": "com.azul.java"
         },
         {
@@ -38,12 +38,12 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "bbbbaf57e6426830ff5bef45f74d3577e88049b6ce9017cc956d61439e4daaa1",
+            "sha256": "cb8945892f2396a153e838e575690ea8ea3df0795ad8f62b7bae081de2237b01",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "749286b3ca93d917cc8d3cb24b66e33c9900c38b8b9ed56f1f4c7d673b6e1711",
+            "sha256": "8181c76e1c9de8e4fa6b391692e83a88458b6fcc6c0014bc2ffa623068b53316",
             "uid": "net.minecraft"
         },
         {
@@ -58,7 +58,7 @@
         },
         {
             "name": "NeoForge",
-            "sha256": "b5fac1b4ac9f4e2a1482aceb3513cea498d579596eda0b1b98d64656d460ca4e",
+            "sha256": "ed562799c53571863aa8c044e19b1eced75a9ca3832b105ff5914fb13edabb72",
             "uid": "net.neoforged"
         },
         {
@@ -73,7 +73,7 @@
         },
         {
             "name": "Quilt Loader",
-            "sha256": "d8b5ea92ed8ef0534ab32c9eed82109f17f4a86cbfde7ad5984fb2e3ec7aa37e",
+            "sha256": "33abe4d2729700f80cdee588eab6a7b96101eaf08a515311eaa08cacf08843c3",
             "uid": "org.quiltmc.quilt-loader"
         },
         {
