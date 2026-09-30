@@ -5,6 +5,78 @@
     "versions": [
         {
             "recommended": false,
+            "releaseTime": "2026-09-28T18:56:23+00:00",
+            "requires": [
+                {
+                    "equals": "26.3",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "555435184f857fd982417b29f634158be034b74963879d8663c67e1d8fb8a74c",
+            "version": "66.0.8"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2026-09-27T16:21:56+00:00",
+            "requires": [
+                {
+                    "equals": "26.3",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "88707b3fe4b4061b3596555bb003bead69707a175fc0161e268a60810501c2d1",
+            "version": "66.0.6"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2026-09-27T01:36:40+00:00",
+            "requires": [
+                {
+                    "equals": "26.3",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "ca7edadd7bdf1a438046904372d9348e8ec3830397018f28e2e56c0bd41c292b",
+            "version": "66.0.5"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2026-09-26T02:17:44+00:00",
+            "requires": [
+                {
+                    "equals": "26.3",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "cd1f14347b53503f39f84fc10b7f750544813a7570d407988d661bf45f9e08ad",
+            "version": "66.0.4"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2026-09-23T22:18:10+00:00",
+            "requires": [
+                {
+                    "equals": "1.21.5",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "034246ddd8bd45f787212afb0bcaef933bcaba96b9c8775741857486634a645f",
+            "version": "55.1.14"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2026-09-22T23:21:05+00:00",
+            "requires": [
+                {
+                    "equals": "26.3",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "ac3cbf134fa52b0d0b53ddeeeffa354b9ba493c3673680d5ccff189da797141f",
+            "version": "66.0.3"
+        },
+        {
+            "recommended": false,
             "releaseTime": "2026-09-19T21:05:53+00:00",
             "requires": [
                 {

@@ -5,6 +5,12 @@
     "versions": [
         {
             "recommended": false,
+            "releaseTime": "2026-09-21T10:22:53+00:00",
+            "sha256": "bac5c04286f07b6f7d736112229de259fe183f26b0193798a133c97c9fde24aa",
+            "version": "java27"
+        },
+        {
+            "recommended": false,
             "releaseTime": "2026-03-23T19:32:48+00:00",
             "sha256": "fc7026371f61301597a7b7dc1e7dbdf2368d8d1a92f19882c532f349ec77b1dc",
             "version": "java26"
