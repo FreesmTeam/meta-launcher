@@ -3,7 +3,7 @@
     "packages": [
         {
             "name": "Ely.by Authlib",
-            "sha256": "3911b50270cafc97c42c6829ca2cd66db45c0f2502691430dcae41ab99727871",
+            "sha256": "2849c29bad3b0bb21c4785eb0ee8748961e4edb5ba0df1cd83adb050df89d50d",
             "uid": "by.ely.authlib"
         },
         {
@@ -53,7 +53,7 @@
         },
         {
             "name": "Forge",
-            "sha256": "63d051bf0cf74f1c602ff73429dd45d9f7dca6ada24332e391e8e1da15cf8da2",
+            "sha256": "9a2d7417b075285904eba4bfaf78a29bbecbc5bb52930e4c43ca2ea9bc45a134",
             "uid": "net.minecraftforge"
         },
         {
