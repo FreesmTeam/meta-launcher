@@ -5,6 +5,30 @@
     "versions": [
         {
             "recommended": false,
+            "releaseTime": "2026-10-15T02:18:55+00:00",
+            "requires": [
+                {
+                    "equals": "26.2",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "cdedb6acd961b70ffffb45548b3bd713b8ea3ce31d9056e5de4c4456db98bba8",
+            "version": "65.1.5"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2026-10-15T02:12:35+00:00",
+            "requires": [
+                {
+                    "equals": "26.3",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "b6ddbb4160adeda70f2bc165c78584404667374b9d6e389c1abfa0e986dd0cf1",
+            "version": "66.0.12"
+        },
+        {
+            "recommended": false,
             "releaseTime": "2026-10-13T17:49:02+00:00",
             "requires": [
                 {
