@@ -33,12 +33,12 @@
         },
         {
             "name": "Fabric Loader",
-            "sha256": "3c9673488bb0d1a0d141e54d44d0be492c53e3d90b0e77285141aa43a569e36f",
+            "sha256": "2b8e7a50c1c41f7c21d421eec7bd2a6ea4e2fd4c8df2d6cf08801137967cc5f2",
             "uid": "net.fabricmc.fabric-loader"
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "1365477c65c480d5a70f4a5747c8ca206ad400f50a901bbf4655d91edf65869f",
+            "sha256": "6571026bd5c231aff67b6f812f2cb4633fb27e810d902077ea4508e5b10706e8",
             "uid": "net.fabricmc.intermediary"
         },
         {
