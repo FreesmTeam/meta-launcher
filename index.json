@@ -28,7 +28,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "6e1bc21652627b1c8f6bdbbf5515d0956c590f3c2a487adde7c9b99dca487f2b",
+            "sha256": "0f54ed58973843b2bb1f189c5939653ca227fdc55ff7cf79aba0d1d032b6a69f",
             "uid": "net.adoptium.java"
         },
         {
