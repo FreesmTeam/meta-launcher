@@ -11,7 +11,7 @@
             ],
             "recommended": false,
             "releaseTime": "2026-09-01T11:29:01+00:00",
-            "sha256": "6103dc88d460ac8f7a7185045ba7f8c165353825e3024b275ddd1edf52bd310c",
+            "sha256": "a7fb39cc0aaaf7c545667f570f3baaaf103e51974da45cf74dc92c112c083406",
             "type": "release",
             "version": "3.4.3",
             "volatile": true
@@ -24,7 +24,7 @@
             ],
             "recommended": false,
             "releaseTime": "2026-08-04T11:49:07+00:00",
-            "sha256": "ce1070fc14cd8181f5cef83b4362d45b1a8dc837cf04b1d1d98ba684213d0de2",
+            "sha256": "87bbd95a64d043018bc78341add2d6f3c16fab9d46c35295568c2cc048758341",
             "type": "release",
             "version": "3.4.2",
             "volatile": true
@@ -37,7 +37,7 @@
             ],
             "recommended": false,
             "releaseTime": "2026-07-16T13:59:30+00:00",
-            "sha256": "864ac6c11bf5442e83f8e25d6741df2b077512a8ad837c7f55dee53fe4f3d0dd",
+            "sha256": "4108a1aaaf182a397b588d9ee086a7473d1bc15407169475676740e04da6966b",
             "type": "release",
             "version": "3.4.1",
             "volatile": true
@@ -50,7 +50,7 @@
             ],
             "recommended": false,
             "releaseTime": "2025-10-21T11:38:51+00:00",
-            "sha256": "bfc5e9d425ef1596a9b3b2212740f23f9815fe358836096b4fdcbfbdde34c4c9",
+            "sha256": "5577a98a1d292f46256feacfa0c6b5e39569d47f7da2453ee0e86032cc8ad9c4",
             "type": "release",
             "version": "3.3.6",
             "volatile": true
@@ -63,7 +63,7 @@
             ],
             "recommended": false,
             "releaseTime": "2025-04-29T12:21:01+00:00",
-            "sha256": "2aa118909ef26c0710d3ff746d0bfbffbdfe9d3575e19526434ff8fe6bb27ff7",
+            "sha256": "9a6169200a9fb4ab011143c5d1fd1956d2a64cfd99ea3b08eef118551da7d276",
             "type": "release",
             "version": "3.3.3",
             "volatile": true
@@ -76,7 +76,7 @@
             ],
             "recommended": false,
             "releaseTime": "2024-03-14T14:21:33+00:00",
-            "sha256": "b50a2085b3b771590f357847b82550e7b5fa9d1381f9edf8961733d3ca269e91",
+            "sha256": "dcaf9c5be1c11ec5a0a5617cf263827e491a192ad6d31364b0d945884c420f7c",
             "type": "release",
             "version": "3.3.2",
             "volatile": true
@@ -89,7 +89,7 @@
             ],
             "recommended": false,
             "releaseTime": "2023-05-19T11:39:46+00:00",
-            "sha256": "554275ee78f6b57a2c0adc898655c6a357bfb50942e5e498039d2e7e169859ce",
+            "sha256": "bd747e202f658f23a75915a104cd8791316387096817fa56aa75a4a6fb613adc",
             "type": "release",
             "version": "3.3.1",
             "volatile": true
