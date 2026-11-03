@@ -28,7 +28,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "44f8f3468b0295aac1655f12a256842d876004222332534476a71c97af155b11",
+            "sha256": "588a3fc19724338ef3e595d9c0776943fc07b5599f059a2061892fef36da9031",
             "uid": "net.adoptium.java"
         },
         {
@@ -38,12 +38,12 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "3e63838bbf65cc6f872ff85c6880da8f66eeba784c9ae52c2e37a56d1e90cbad",
+            "sha256": "ee14c0e87008a1a83deb44069b63c558fcc7722468786c93d25dbf378feac607",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "a325a69f9d12f2bd40e9134b52630bc83f116470d9749742eb17d0a280223ae3",
+            "sha256": "42f777b6344890f9fb4943caf385645f60e8fd808a963c86bee97ccbd319b179",
             "uid": "net.minecraft"
         },
         {
