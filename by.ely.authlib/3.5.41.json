@@ -6,7 +6,7 @@
                 "artifact": {
                     "sha1": "91b6a094f86c1269436c47d214fb2d6bdef879fb",
                     "size": 109278,
-                    "url": "https://repo.llaun.ch/libraries/by/ely/authlib/3.5.41-ely.6/authlib-3.5.41-ely.6.jar"
+                    "url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/3.5.41-ely.6/authlib-3.5.41-ely.6.jar"
                 }
             },
             "name": "by.ely:authlib:3.5.41-ely.6"
