@@ -38,12 +38,12 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "b8ebfc53b1735775fe9007063df045886f158b962ec673323d4e5de5d8d0c08c",
+            "sha256": "b5a01d83c0f9e1d3b9c1985effb2e4170be1a598281fdf543f86715add061fec",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "c47c4f26cc24b16c0ff5e8488c32642958133ca91a7ad074394b2f62e432467b",
+            "sha256": "c9a39221da9da9b1792cf2a21ccac8edf3268b28ad93a74f9cb71f6928fab786",
             "uid": "net.minecraft"
         },
         {
