@@ -8,7 +8,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "aa3f1eaffe8e1130afe9cd9e979bf480d238938aedb9e8250bdef0f958170875",
+            "sha256": "b0d4310d4067545023a5554d07b78ccf4085e87e5af57968ab3b6ac442d9d0f7",
             "uid": "com.azul.java"
         },
         {
@@ -53,7 +53,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "c59d430a5459746ead3bd04dae1e51632fd8f9e38ddfe114e1adaa760bba3d5b",
+            "sha256": "35694f1fe6bb4aa36be0ad31546105443564eebe77204147ea7158b1c45422d1",
             "uid": "net.minecraft.java"
         },
         {
