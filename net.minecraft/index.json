@@ -134,7 +134,7 @@
             "version": "26.4-snapshot-1"
         },
         {
-            "recommended": false,
+            "recommended": true,
             "releaseTime": "2026-09-15T11:23:02+00:00",
             "requires": [
                 {
@@ -7895,15 +7895,15 @@
             "version": "17w43a"
         },
         {
-            "recommended": true,
+            "recommended": false,
             "releaseTime": "2017-09-18T08:39:46+00:00",
             "requires": [
                 {
-                    "suggests": "3.3.1",
-                    "uid": "org.lwjgl3"
+                    "suggests": "2.9.4-nightly-20150209",
+                    "uid": "org.lwjgl"
                 }
             ],
-            "sha256": "b1370d1a5c9e5ccd57487526c7bc2332ed356d3c13bf658250288c5a2b15b01c",
+            "sha256": "9f985e63b5df42a5bdf44c4a5688ed5605913bbe9f541a436c7aae950c6e21fc",
             "type": "release",
             "version": "1.12.2"
         },

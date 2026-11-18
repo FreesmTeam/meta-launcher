@@ -36,6 +36,32 @@
                 }
             ],
             "recommended": false,
+            "releaseTime": "2026-07-16T13:59:30+00:00",
+            "sha256": "4108a1aaaf182a397b588d9ee086a7473d1bc15407169475676740e04da6966b",
+            "type": "release",
+            "version": "3.4.1",
+            "volatile": true
+        },
+        {
+            "conflicts": [
+                {
+                    "uid": "org.lwjgl"
+                }
+            ],
+            "recommended": false,
+            "releaseTime": "2025-10-21T11:38:51+00:00",
+            "sha256": "5577a98a1d292f46256feacfa0c6b5e39569d47f7da2453ee0e86032cc8ad9c4",
+            "type": "release",
+            "version": "3.3.6",
+            "volatile": true
+        },
+        {
+            "conflicts": [
+                {
+                    "uid": "org.lwjgl"
+                }
+            ],
+            "recommended": false,
             "releaseTime": "2025-04-29T12:21:01+00:00",
             "sha256": "9a6169200a9fb4ab011143c5d1fd1956d2a64cfd99ea3b08eef118551da7d276",
             "type": "release",
@@ -123,25 +149,9 @@
         {
             "recommended": false,
             "releaseTime": "2017-04-05T13:58:01+00:00",
-            "sha256": "34a82adc31eb0d83e1c2ebc93ddfb86072e9cd59812ab3c9eb13ebafe9a94838",
-            "type": "release",
-            "version": "3.3.6",
-            "volatile": true
-        },
-        {
-            "recommended": false,
-            "releaseTime": "2017-04-05T13:58:01+00:00",
             "sha256": "45cd6ad3817900565fc75320f9607933ee87d66ae91ffcab41acbd667e639be8",
             "type": "release",
             "version": "3.3.4-27-CLEANROOM",
-            "volatile": true
-        },
-        {
-            "recommended": true,
-            "releaseTime": "2017-04-05T13:58:01+00:00",
-            "sha256": "01a7f2726c458b09daaf0d3cc9560db4ff269c7ad98f4a82267786e39f7b3925",
-            "type": "release",
-            "version": "3.4.1",
             "volatile": true
         }
     ]

@@ -1,8 +1,5 @@
 {
     "formatVersion": 1,
     "name": "LWJGL 3",
-    "recommended": [
-        "3.4.1"
-    ],
     "uid": "org.lwjgl3"
 }
