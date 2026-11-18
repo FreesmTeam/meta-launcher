@@ -12,6 +12,11 @@
             "uid": "com.azul.java"
         },
         {
+            "name": "Cleanroom",
+            "sha256": "1fe76bfb01c2dcb7fe1e0cbf480978bec42e84122ad58d8b1dd1bf008758939e",
+            "uid": "com.cleanroommc.cleanroom"
+        },
+        {
             "name": "Java Runtimes",
             "sha256": "60cc888e2984feb5c2bf1ecb13159f88917901e7f4781d5f339fad64b54bcc58",
             "uid": "com.ibm.java"
@@ -43,12 +48,12 @@
         },
         {
             "name": "Minecraft",
-            "sha256": "24954669f2ae577fe491621c29d3fdea9a2d865c1a92c012ad2793796e3170c4",
+            "sha256": "0531760a658490fb8f068f4cc2a3f3242cc76327fab012b0e94aa4c1129cc145",
             "uid": "net.minecraft"
         },
         {
             "name": "Java Runtimes",
-            "sha256": "53954f0fd8255beb2c0404c20fa037614c828d04ceef15ebbec4372ab9a64128",
+            "sha256": "c59d430a5459746ead3bd04dae1e51632fd8f9e38ddfe114e1adaa760bba3d5b",
             "uid": "net.minecraft.java"
         },
         {
@@ -68,7 +73,7 @@
         },
         {
             "name": "LWJGL 3",
-            "sha256": "98c891ddd8aedac5087c797e0eef0eec16e65f6641aad068aeedbc0444573dab",
+            "sha256": "6347c41c553291e6654029af9111c2eec284f55ed278af14491550512040a1a1",
             "uid": "org.lwjgl3"
         },
         {

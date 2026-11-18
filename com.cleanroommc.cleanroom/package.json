@@ -1,0 +1,13 @@
+{
+    "authors": [
+        "CleanroomMC"
+    ],
+    "description": "Cleanroom is a Forge-compatible mod loader for Minecraft 1.12.2 with support for modern Java (Java 25+).",
+    "formatVersion": 1,
+    "name": "Cleanroom",
+    "projectUrl": "https://github.com/CleanroomMC/Cleanroom",
+    "recommended": [
+        "0.5.15-alpha"
+    ],
+    "uid": "com.cleanroommc.cleanroom"
+}

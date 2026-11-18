@@ -5,8 +5,8 @@
     "versions": [
         {
             "recommended": false,
-            "releaseTime": "2025-12-10T14:14:17+00:00",
-            "sha256": "6cd7f4c7712372b7a4e63c3918264439bdaaf919841dff8699c33440ba056cae",
+            "releaseTime": "2026-10-22T08:18:33+00:00",
+            "sha256": "71f2abfb75d8570a04eb2d23c7d32b769abca4cb4b438080e8266de4c3717467",
             "version": "java25"
         },
         {
