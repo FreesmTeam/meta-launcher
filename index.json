@@ -33,7 +33,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "7caeab9e29870ebbfa8cd9d5afd4317fdaeb59f024d0dde8fd5a89d3bc9dc03b",
+            "sha256": "3a134b23ffc3f9fa1a919f799c4da3ee53be088d6200babc423c773ffba810b4",
             "uid": "net.adoptium.java"
         },
         {
@@ -53,7 +53,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "35694f1fe6bb4aa36be0ad31546105443564eebe77204147ea7158b1c45422d1",
+            "sha256": "f33fe8706df729ebe4b19a30c5f50d35d2cd26ba5a70f8589da84b3c2c6a61c7",
             "uid": "net.minecraft.java"
         },
         {
