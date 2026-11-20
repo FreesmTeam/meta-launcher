@@ -18,7 +18,7 @@
         {
             "recommended": false,
             "releaseTime": "2025-09-17T11:42:50+00:00",
-            "sha256": "ff3fe93bf4c9751953f80d9a1a0bef57d76c65ff6d530909307f966f2b561dd2",
+            "sha256": "95c1c1ae1b3d934faa71a08ee23fe9dc94faf6fc006b0e75c40cdce978f1e14a",
             "version": "java25"
         },
         {
@@ -66,7 +66,7 @@
         {
             "recommended": false,
             "releaseTime": "2021-10-27T13:36:51+00:00",
-            "sha256": "f236ef2209415ec785903141b1440f0095a7c236a8a892b2ad919e3b3963c5c6",
+            "sha256": "78627527ccc06442da1fe8490e98aad17c12cc6151c21b7c873ea1e6ef261eb3",
             "version": "java17"
         },
         {
