@@ -3,7 +3,7 @@
     "packages": [
         {
             "name": "Ely.by Authlib",
-            "sha256": "80cbdc8f5d958c5b8d143689d0cd76cb8fd76e43ec52d12b651cee403c8b2067",
+            "sha256": "2c129dada4ca869576a794c164a02ed93a4e2afa8bb282cda04d778cd1aa51f6",
             "uid": "by.ely.authlib"
         },
         {
@@ -43,12 +43,12 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "b5a01d83c0f9e1d3b9c1985effb2e4170be1a598281fdf543f86715add061fec",
+            "sha256": "fd85e7861992869cf1a43c37381f8eb02faecf0454d8a1ec8f1fc6ddb7e98388",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "c47e6b31d1c95b02578ecd744f8a9fb374a3de3009333582d4875f1d9faf1f0d",
+            "sha256": "dc5d06e7832d3373fdad0c6e50cc0ae6ab05bf596242335752fa5dc1b53b53ee",
             "uid": "net.minecraft"
         },
         {
