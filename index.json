@@ -33,7 +33,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "c3b4b01b914f033c90d0838ae067b422f0cceb4312e418348dfdace7c00375d9",
+            "sha256": "4554a3b99fd0633f42273ab0e99afb27fd3afdb168f4d4be69cd3f747506e18d",
             "uid": "net.adoptium.java"
         },
         {
@@ -48,12 +48,12 @@
         },
         {
             "name": "Minecraft",
-            "sha256": "dc5d06e7832d3373fdad0c6e50cc0ae6ab05bf596242335752fa5dc1b53b53ee",
+            "sha256": "e403f97038a2a9e3d8c253250f516347d24fdb905695ce261db6118c08a9deaa",
             "uid": "net.minecraft"
         },
         {
             "name": "Java Runtimes",
-            "sha256": "f33fe8706df729ebe4b19a30c5f50d35d2cd26ba5a70f8589da84b3c2c6a61c7",
+            "sha256": "57044819c0e1ef9185c5fcf12c00d4ece88789c70e8065d79a5ca3d2f495960a",
             "uid": "net.minecraft.java"
         },
         {
@@ -73,7 +73,7 @@
         },
         {
             "name": "LWJGL 3",
-            "sha256": "7a713a810346f125bdfd4b23bb575bca31410ea3df5b64c87a8b2cf8bf77c67f",
+            "sha256": "5ad13f7dd05662b2c7d5334157272dd87e2a823919417f9e4e0cac9463441ebd",
             "uid": "org.lwjgl3"
         },
         {
