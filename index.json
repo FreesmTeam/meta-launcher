@@ -48,7 +48,7 @@
         },
         {
             "name": "Minecraft",
-            "sha256": "e403f97038a2a9e3d8c253250f516347d24fdb905695ce261db6118c08a9deaa",
+            "sha256": "aa1f065cc2f9bacc499d45f9f10f33a7c8b7703649a087adbed1bc5249e6971c",
             "uid": "net.minecraft"
         },
         {
@@ -73,7 +73,7 @@
         },
         {
             "name": "LWJGL 3",
-            "sha256": "5ad13f7dd05662b2c7d5334157272dd87e2a823919417f9e4e0cac9463441ebd",
+            "sha256": "84937494603dfbb9f389e10669484c67c752349bec46c31b1f4e8c3f5fa5f605",
             "uid": "org.lwjgl3"
         },
         {
