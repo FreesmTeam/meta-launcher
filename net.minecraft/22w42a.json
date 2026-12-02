@@ -9,10 +9,10 @@
     ],
     "assetIndex": {
         "id": "1",
-        "sha1": "3b061ffc2fbbd60a768a85eda8631a5353aced53",
+        "sha1": "b19ddbdbab40cc07516e908db9e098f187e061a9",
         "size": 392844,
-        "totalSize": 593815932,
-        "url": "https://piston-meta.mojang.com/v1/packages/3b061ffc2fbbd60a768a85eda8631a5353aced53/1.json"
+        "totalSize": 593844735,
+        "url": "https://piston-meta.mojang.com/v1/packages/b19ddbdbab40cc07516e908db9e098f187e061a9/1.json"
     },
     "compatibleJavaMajors": [
         17

@@ -5,20 +5,20 @@
     "versions": [
         {
             "recommended": false,
-            "releaseTime": "2025-12-10T14:14:17+00:00",
-            "sha256": "698b41078760a1ac7484d37b31805a80cecedac8a4ecec793ad8d8131dc35d1a",
+            "releaseTime": "2026-10-22T08:58:07+00:00",
+            "sha256": "af44ca9bbfd05224b335bb213c2cb4cc09dca2ce65185b1893292fed6dfab7e2",
             "version": "java25"
         },
         {
             "recommended": false,
-            "releaseTime": "2025-05-19T08:30:12+00:00",
-            "sha256": "44604a6ec0701e7d03407d49c03cf365b67961ec06407a3584736558a595ca1b",
+            "releaseTime": "2026-10-22T08:58:06+00:00",
+            "sha256": "ad9b94ee3cce43db4a79286475543f01b1ac26a5b5ec966330b9956262896a3c",
             "version": "java21"
         },
         {
             "recommended": false,
             "releaseTime": "2021-11-15T14:19:45+00:00",
-            "sha256": "ed02bfad10e03d9a2781699c671eebe868e919dba08079568680e55395b70f7d",
+            "sha256": "740bad2c363256e59052a5eec88af9613b4bd3f5ecd8244ca91e5014291cb229",
             "version": "java17"
         },
         {

@@ -4,16 +4,16 @@
         {
             "downloads": {
                 "artifact": {
-                    "sha1": "8ad1adc0df55aa40397b4fe737bf29ab9492a6b5",
-                    "size": 122983,
-                    "url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/3.18.38-ely.6/authlib-3.18.38-ely.6.jar"
+                    "sha1": "0afdb07abe1337216f05cd1fd356d5619ee5b9c3",
+                    "size": 122985,
+                    "url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/3.18.38-ely.7/authlib-3.18.38-ely.7.jar"
                 }
             },
-            "name": "by.ely:authlib:3.18.38-ely.6"
+            "name": "by.ely:authlib:3.18.38-ely.7"
         }
     ],
     "name": "Ely.by Authlib",
-    "releaseTime": "2026-11-24T15:40:17+00:00",
+    "releaseTime": "2026-12-01T20:34:01+00:00",
     "uid": "by.ely.authlib",
     "version": "3.18.38"
 }

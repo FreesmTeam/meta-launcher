@@ -1,0 +1,19 @@
+{
+    "formatVersion": 1,
+    "libraries": [
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "211d353b2e7d58cf08797399d81f2533c7ac423c",
+                    "size": 191335,
+                    "url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/13.0.85-ely.1/authlib-13.0.85-ely.1.jar"
+                }
+            },
+            "name": "by.ely:authlib:13.0.85-ely.1"
+        }
+    ],
+    "name": "Ely.by Authlib",
+    "releaseTime": "2026-12-01T20:34:01+00:00",
+    "uid": "by.ely.authlib",
+    "version": "13.0.85"
+}

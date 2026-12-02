@@ -3,7 +3,7 @@
     "packages": [
         {
             "name": "Ely.by Authlib",
-            "sha256": "2c129dada4ca869576a794c164a02ed93a4e2afa8bb282cda04d778cd1aa51f6",
+            "sha256": "ce30e3ac850ecb7a7de19747b68803dfee74898d7b10c70d0565d35257c28667",
             "uid": "by.ely.authlib"
         },
         {
@@ -33,7 +33,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "f891ff878d53829230d7ac918953fa10672c3a1e768ff0b362de568015b59ad6",
+            "sha256": "73fdacd3125c11b0dde37517feaeec4cfee2ce728769eaba8653d7e2e17129d7",
             "uid": "net.adoptium.java"
         },
         {
@@ -43,27 +43,27 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "fd85e7861992869cf1a43c37381f8eb02faecf0454d8a1ec8f1fc6ddb7e98388",
+            "sha256": "addafcfa7b593f59827365c97629f99f97b5cdb27026e65fbb557d632b9bcd87",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "aa1f065cc2f9bacc499d45f9f10f33a7c8b7703649a087adbed1bc5249e6971c",
+            "sha256": "51868486adf97030b9facb25836777f69796b472cd497c4d302cce994a05b34c",
             "uid": "net.minecraft"
         },
         {
             "name": "Java Runtimes",
-            "sha256": "57044819c0e1ef9185c5fcf12c00d4ece88789c70e8065d79a5ca3d2f495960a",
+            "sha256": "a386b20af8f573e8f02b7fcb14792aecf9f7cd53d7c166927e58173959a3de31",
             "uid": "net.minecraft.java"
         },
         {
             "name": "Forge",
-            "sha256": "7ba4f5d9e5b719854de73d36cf503f7f4a050920d85b60bd4bff3b8cd78d74f3",
+            "sha256": "a08d387f9bf608fd395d240f6ebaf657085dfacef6bb306197ddf7eb88f977c3",
             "uid": "net.minecraftforge"
         },
         {
             "name": "NeoForge",
-            "sha256": "9f09a6dc9bf09f6c516d3020ae35858366d9dd5af03b3177f9ed9e1c3af5a468",
+            "sha256": "b42079c69d87ba430726f0cd5cde3626485e9b8c1478aa89fa58cd857aae9a71",
             "uid": "net.neoforged"
         },
         {
@@ -73,7 +73,7 @@
         },
         {
             "name": "LWJGL 3",
-            "sha256": "84937494603dfbb9f389e10669484c67c752349bec46c31b1f4e8c3f5fa5f605",
+            "sha256": "bbe95689209ffc64263c34766b927fc676e7452e345789c47da853b43f9fdb3f",
             "uid": "org.lwjgl3"
         },
         {
