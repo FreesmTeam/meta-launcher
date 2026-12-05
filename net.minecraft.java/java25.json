@@ -17,6 +17,7 @@
             "vendor": "mojang",
             "version": {
                 "build": 1,
+                "buildstr": "1",
                 "major": 25,
                 "minor": 0,
                 "name": "25.0.5.1-1",
@@ -37,6 +38,7 @@
             "vendor": "mojang",
             "version": {
                 "build": 1,
+                "buildstr": "1",
                 "major": 25,
                 "minor": 0,
                 "name": "25.0.5.1-1",
@@ -57,6 +59,7 @@
             "vendor": "mojang",
             "version": {
                 "build": 1,
+                "buildstr": "1",
                 "major": 25,
                 "minor": 0,
                 "name": "25.0.5.1-1",
@@ -77,6 +80,7 @@
             "vendor": "mojang",
             "version": {
                 "build": 1,
+                "buildstr": "1",
                 "major": 25,
                 "minor": 0,
                 "name": "25.0.5.1-1",
@@ -97,6 +101,7 @@
             "vendor": "mojang",
             "version": {
                 "build": 1,
+                "buildstr": "1",
                 "major": 25,
                 "minor": 0,
                 "name": "25.0.5.1-1",
