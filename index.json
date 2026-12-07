@@ -43,12 +43,12 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "c84f5cf64723d02bdd714cf131cd4879476abd570755d65d8880e442f9648680",
+            "sha256": "8de9e1ab37d11d8142f71bf7c4099e9b7f07461fa5d777354ae89816c26018a3",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "c19432dd61b920dd1f7f02caa92828c0211df45888f7a1eae628c6cdb381e4e0",
+            "sha256": "c43a29bd16ac21057b27c1d6c263e93029e59f5cf739c5c293944199e72fae98",
             "uid": "net.minecraft"
         },
         {
@@ -73,7 +73,7 @@
         },
         {
             "name": "LWJGL 3",
-            "sha256": "bbe95689209ffc64263c34766b927fc676e7452e345789c47da853b43f9fdb3f",
+            "sha256": "b5fa18a0474035b88eaf43ed199da855f57681429c896aae3ec596a8d5aa40f2",
             "uid": "org.lwjgl3"
         },
         {
