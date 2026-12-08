@@ -10,8 +10,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2026-12-07T15:21:27+00:00",
-            "sha256": "fa74f64d946bed97dcd245fea96b5dbfef9e1fa55ead48b35f40f5f9bc8ac02b",
+            "releaseTime": "2026-12-08T09:55:40+00:00",
+            "sha256": "26b6c2a5a2c4a61cade9e102021e7d7c9d00aa3de1def9f829615cfc4fac057a",
             "type": "release",
             "version": "3.4.3-mojang",
             "volatile": true
