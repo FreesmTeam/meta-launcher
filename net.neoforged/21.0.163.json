@@ -11,6 +11,9 @@
         },
         {
             "uid": "com.mumfrey.liteloader"
+        },
+        {
+            "uid": "com.cleanroommc.cleanroom"
         }
     ],
     "formatVersion": 1,

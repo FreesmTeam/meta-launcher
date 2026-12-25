@@ -4,6 +4,12 @@
     "uid": "org.lwjgl",
     "versions": [
         {
+            "recommended": false,
+            "releaseTime": "2026-12-16T13:33:00+00:00",
+            "sha256": "b2c54c79fdfbc1a12cfb15f9eaaf284edd091a6fa076c5a2b34b7d4c9dcfee2e",
+            "version": "3.4.3"
+        },
+        {
             "conflicts": [
                 {
                     "uid": "org.lwjgl3"

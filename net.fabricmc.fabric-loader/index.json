@@ -16,6 +16,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": true,
@@ -25,7 +28,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "9de3fb32c885dbeeacac01a81377a410d0774f615b761e48887fba23c8ff144b",
+            "sha256": "947e2099a10792830375005a3c4420c1ecda798225f9d65c3a21b3083b3d36e2",
             "type": "release",
             "version": "0.20.1"
         },
@@ -42,6 +45,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -51,7 +57,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "933ab21ed617807afeb7db2aa41320ff0f3885a80861f9ebc12767ea1c95a739",
+            "sha256": "a766329dc14bb49a0375c84b0dc4ef87b219d4538f5c6660b3273abf7ab769ad",
             "type": "release",
             "version": "0.20.0"
         },
@@ -68,6 +74,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -77,7 +86,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "9c114970fbf85ec8eafa17cdd7ef00bae24379c6b6c2799fd226220b2534db73",
+            "sha256": "501139a73be863c5b4a7e5d591fcd4b1e08aed28eece0ea8b5a86b5c4afb4845",
             "type": "release",
             "version": "0.19.5"
         },
@@ -94,6 +103,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -103,7 +115,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a950b6e0d13ab3997fc8596dd6eb2c9314b00a1dffc29ff07269eec2d10f8c64",
+            "sha256": "b5fac4801eb4c5d9480adf70535e8d44d48b2cbabd62a698208d7c9e0018d0cb",
             "type": "release",
             "version": "0.19.4"
         },
@@ -120,6 +132,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -129,7 +144,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "ae3fa34f432b62e6b3eaf2e69a2011d4ddf21a3c3c26bfda0fc596e1631cea45",
+            "sha256": "deaf39b474453b064bc36688a4389095fa9bcc0754a228af0bfa398c27cac36f",
             "type": "release",
             "version": "0.19.3"
         },
@@ -146,6 +161,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -155,7 +173,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "1e5a70e9363991cbc8c803ea3300f569a2de222bd7b994d86b89bb4b3251e39e",
+            "sha256": "56cbe9b4841f2df5208f7537f4a13f05631816c21e8bbe87af89a5eba7c4bf79",
             "type": "release",
             "version": "0.19.2"
         },
@@ -172,6 +190,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -181,7 +202,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "d825937fd29c344c45962d20abadb74992fddcf5f1a9cf88fea0369dcb40996f",
+            "sha256": "fa099296f90f9ae95c97d1c182c7cda02a78a68ca706f0b7367de4b4a4ad4f9a",
             "type": "release",
             "version": "0.19.1"
         },
@@ -198,6 +219,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -207,7 +231,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "2ef48ca99cae40db01336fa07693f9f0e7b2428c49ae463566891cb0b6dc4777",
+            "sha256": "af76ad94a12cad8a52fe490ad81616dff580975ddf4af06ee74c6d22454e63cc",
             "type": "release",
             "version": "0.19.0"
         },
@@ -224,6 +248,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -233,7 +260,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "7b19107f627a3e5a3874d06bdda91e5506f4414a65adbeb029d61f4cf59332a0",
+            "sha256": "493588eeed69880a30c49b6716aec7f2698363582faa31d71a805d077f99f8c3",
             "type": "release",
             "version": "0.18.6"
         },
@@ -250,6 +277,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -259,7 +289,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "871496ac3c1bda24698ced6109d70e01addc9fa3b7a9627e44143c351d919a35",
+            "sha256": "511b97d0ac98cbaf1f7dacbeee71fa1b558f1718af0eabf86c77152071bb5b31",
             "type": "release",
             "version": "0.18.5"
         },
@@ -276,6 +306,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -285,7 +318,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "72dfbfb0f6e2ce4729d58462197e8e9b2a069233a84bf1f9cfaa550a37334f83",
+            "sha256": "4ea0510faa51966fed845c8d583e1c8181dba6c5303ab7225e54d9a866e3b55a",
             "type": "release",
             "version": "0.18.4"
         },
@@ -302,6 +335,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -311,7 +347,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "19189ac009d0538b9fd1e51b3cde0cc96e6ad167d649c2c7fdf673d9ee935972",
+            "sha256": "c8b7afe8d05b6a31a9f3091256ba69fbb10656e1b968d50a091377063faf903b",
             "type": "release",
             "version": "0.18.3"
         },
@@ -328,6 +364,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -337,7 +376,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "6781cb1bcc5bc1ce5c8ebbc081c313235c19e4702e9f1f73cd3ebaf816e87535",
+            "sha256": "3168d44fc1de5c72ea7910331653450299ce1499f05f36bbdf55bb9d47120256",
             "type": "release",
             "version": "0.18.2"
         },
@@ -354,6 +393,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -363,7 +405,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "2f4c08bf86217c0d70e6770dcdff41691424ecfed9d19a88cf047c7ed989f1f1",
+            "sha256": "ed359500cee7beb835d595004c1d62156556485b7c3f6f7ac9b102ad906e8b29",
             "type": "release",
             "version": "0.18.1"
         },
@@ -380,6 +422,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -389,7 +434,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "f6c567d8cabed155e7994754594f7ae5614f0d17df546126c4397864587e7611",
+            "sha256": "6f4920479ecc5533e51df0bc79e8bb624162380d32400cf50f33518ad73535df",
             "type": "release",
             "version": "0.18.0"
         },
@@ -406,6 +451,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -415,7 +463,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a58bbc321734ebd9dd2c6b66844e8a3962f84e73ac59b2f569888f7c81695d3b",
+            "sha256": "969e03f666851e156cca8080325f0d5f55bb32be3a2cb364bc9fac2746a19081",
             "type": "release",
             "version": "0.17.3"
         },
@@ -432,6 +480,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -441,7 +492,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "51fe76bf5cfcdebca0c93d9330f10fa39f753c27df8388f60d6813aea53eb579",
+            "sha256": "2369f6dee35c47208eaf0b3dbd25be17bce963fac7bc987dc42ba4e3de8c602b",
             "type": "release",
             "version": "0.17.2"
         },
@@ -458,6 +509,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -467,7 +521,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "6a03f5e155a87dee456b09ea03518f13631399b20d64473d883cf9855fabbaf4",
+            "sha256": "663b28989c5b436d325fd999790cd30603b16da6c90afcd60f036f674c3c6457",
             "type": "release",
             "version": "0.17.1"
         },
@@ -484,6 +538,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -493,7 +550,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "006e8bdc0916340551363ac2701994c09e51d9c8bbdb524da860504a96f62e75",
+            "sha256": "46fc468f4211088f13cd9018d990cf49da9e8477f83a8b23e6dc8ac513d54ab3",
             "type": "release",
             "version": "0.17.0"
         },
@@ -510,6 +567,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -519,7 +579,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "cd1673608236a82fbbdf46004f23c9febd5ef0da22915a9b7adb7d7a7a335b88",
+            "sha256": "4a1c0ed09c3b8e9d78d68b794f72be964e86f99257e1ec725dd9424afa228d87",
             "type": "release",
             "version": "0.16.14"
         },
@@ -536,6 +596,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -545,7 +608,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "3eafdc455eab52ba6d0138bc556e96dc155514fff64117a25dc874531aafedaa",
+            "sha256": "d07f7ee172f71ec350b86b72b7e11360bb3e2453788c0ae1e748f01ed40e454d",
             "type": "release",
             "version": "0.16.13"
         },
@@ -562,6 +625,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -571,7 +637,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "83283be691a31256f565868c253b4f9529471502672ceac1bb80d47e88e643a0",
+            "sha256": "eed779a33052c1cb93b9ba7963e9a84707b4bfd996918a3facbaf923943b4594",
             "type": "release",
             "version": "0.16.12"
         },
@@ -588,6 +654,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -597,7 +666,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "76254a411e9e73ccadc30db42f654c6ea2f616b9e681f4bbd300bbf3d80b0609",
+            "sha256": "33bfadf185a96218b2b2a066d54782b6355ba8402578e4398d9c08a32afafe1d",
             "type": "release",
             "version": "0.16.11"
         },
@@ -614,6 +683,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -623,7 +695,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "027a4e040f76c50f047e06a7d70d819cf8d306ec5f4cb410dc13e3b275dad311",
+            "sha256": "6aab89ecced0b1ee3270c6ea775c5d53738476c8648b91b6420ef6ca86677bde",
             "type": "release",
             "version": "0.16.10"
         },
@@ -640,6 +712,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -649,7 +724,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "6430655092e7891ba250256664d0946a44de6d5a00c6f2f0d074d1a30de6be0b",
+            "sha256": "aa8c1ea25f5fdb09152652f27c7266a36eb0002ee088f04c0df883e8b70c0358",
             "type": "release",
             "version": "0.16.9"
         },
@@ -666,6 +741,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -675,7 +753,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "84df49ef1507438199b4fdfe645b298fb4636c7ac41f5c99ae6abd0f0a418224",
+            "sha256": "f28b3b19742a0010badb5ffb15a03b0b6781f4dcd5fbb4f51e91f422ad140768",
             "type": "release",
             "version": "0.16.8"
         },
@@ -692,6 +770,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -701,7 +782,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "c63ab00b473eb973c9164cac890bde0503a782d1f72a091a745872fb722c14fd",
+            "sha256": "b84b36c49b742c1316675a9e03f1e1ac856c2adcd15c1b1f96f496a23a6bc6b3",
             "type": "release",
             "version": "0.16.7"
         },
@@ -718,6 +799,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -727,7 +811,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "7dc88b83dc263dbb7f9cc6734d1c1cf5bb4a154fca737b04d55bf8bda28a72f9",
+            "sha256": "e537372be7ac3c23f197785d9da483136dd85136c2d75d9b87371ad982b2cccf",
             "type": "release",
             "version": "0.16.6"
         },
@@ -744,6 +828,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -753,7 +840,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "e7e80aded603c5f50e4227897bbf1315e687d226e46336e2f0b776bb31a25f06",
+            "sha256": "7f75e64af749b2a4024805ffa85b8e6945fda7658f48728aeaf15e19fc82a05d",
             "type": "release",
             "version": "0.16.5"
         },
@@ -770,6 +857,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -779,7 +869,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "d62030dfcc85580521640f851dad5f087fa18f9d1858f3a8dda166fae6734dcd",
+            "sha256": "a5e1d78ab381432107ba0ba7f892c0865b28c79f6578bbd1f78dad444d0b1c48",
             "type": "release",
             "version": "0.16.4"
         },
@@ -796,6 +886,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -805,7 +898,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "db249e3b25111f024b4a7ce08cba12f846f55a60831d5ad634566ac6e4f2fd4f",
+            "sha256": "eb441122cc5f32901142d5cbe278d00a321b1d96bd2858bd8dbe26f38e0df8b6",
             "type": "release",
             "version": "0.16.3"
         },
@@ -822,6 +915,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -831,7 +927,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a57e2124c71b98831e6e934635524c075caf596a65aba7ead8ddf11de22bdaa6",
+            "sha256": "d9d3059eff634beee19250a3a35f5a08d514074280dbed9c2e430fb55ee9639f",
             "type": "release",
             "version": "0.16.2"
         },
@@ -848,6 +944,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -857,7 +956,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "78f94c694cfd526bebfb0bfc22d7f61284c4614c6413d8674ae2c871893c574a",
+            "sha256": "e088d7b1db38f83392cb9f35efcb7b8b6898d225c951622d54daa30f3f2cfc39",
             "type": "release",
             "version": "0.16.1"
         },
@@ -874,6 +973,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -883,7 +985,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "6eccd4a8248505efede684f22334a160230e5ca003905464a00d06bc2ca2a0a3",
+            "sha256": "01bdd7414414976a1d548a79eeefe48dd26ce9bba7448a5bac31adada1aa5776",
             "type": "release",
             "version": "0.16.0"
         },
@@ -900,6 +1002,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -909,7 +1014,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "02b466febeb1f5448a34117a76641c13174e66461ccbec2395da9f4aa0bbc5b2",
+            "sha256": "2cca840b8d835e9192b0c97918a67df6fb28c890db88e76b9005584152b89824",
             "type": "release",
             "version": "0.15.11"
         },
@@ -926,6 +1031,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -935,7 +1043,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "143d8e876bb3ec614acbc5c907b8866453a0444fec0baf6901a44101deb6ffdd",
+            "sha256": "f128d7ad07bc88fe4cd22c024a10f4c5bc221e1a8b9c773c19ae4722287ad297",
             "type": "release",
             "version": "0.15.10"
         },
@@ -952,6 +1060,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -961,7 +1072,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "0bdf06cc32a42f0188e82a976a2339a5c236b645464e513b0b6fbbfa4a6696ec",
+            "sha256": "863c993d4d86bb8d8a1814157240ce4e9925b0da9c8cf75367978f5e1fcb3c9a",
             "type": "release",
             "version": "0.15.9"
         },
@@ -978,6 +1089,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -987,7 +1101,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "bbba4e0a636b56f37d822503c174fe36125838c3fa10c821d98e68456787c1bc",
+            "sha256": "f7e564a455e08c546e934b5a6412a883d577a00f5e6bb988103b3e8fc318c86d",
             "type": "release",
             "version": "0.15.8"
         },
@@ -1004,6 +1118,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1013,7 +1130,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a0f4165b9366eb7408b7bec2d8f5a5d211f67b3279c2dbb891caf708771aff89",
+            "sha256": "adab5a9fdbabff1a25fe1286f92872f906e6fc0ab2898e48fe230c527ad5f447",
             "type": "release",
             "version": "0.15.7"
         },
@@ -1030,6 +1147,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1039,7 +1159,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "8ff3275e86da687219754f515ce8c120d4b922b011de1c64b555220c1fa1be45",
+            "sha256": "e5883f6bfbb3fd4d3dfc80ed94b923647fcb9e594e576075e88e5c6746c7f80c",
             "type": "release",
             "version": "0.15.6"
         },
@@ -1056,6 +1176,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1065,7 +1188,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "d1ac6260f1b839218e64b37e027fe4abd767983290762fba336269cc629f4d9f",
+            "sha256": "c3ea34459c5d26f2683ea55b6a1df80d853629a84ec4fd0f249448ff60d8244b",
             "type": "release",
             "version": "0.15.5"
         },
@@ -1082,6 +1205,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1091,7 +1217,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "0cdcfdb71e6886d0334297462990d060a3f97c444b1cd59d882fa792accac0a8",
+            "sha256": "c9948b208bce1a55b73d17d332aee3e9294ea33f1b03a167e028762bc0ad28f1",
             "type": "release",
             "version": "0.15.4"
         },
@@ -1108,6 +1234,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1117,7 +1246,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "54c14a95ec7b0a91c421fbd198c7309106a71c521fbbed0577f62768e4e1e5c6",
+            "sha256": "1f939672b3c23f3efdeda3b7f491f14e95c3169b59e7470ffb8e18edb9c40ee6",
             "type": "release",
             "version": "0.15.3"
         },
@@ -1134,6 +1263,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1143,7 +1275,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "abe7d138bd7b98d1071530a4069e83ae6aa2370cc6139fcc8ab2c02828a2f284",
+            "sha256": "85fbdc6675956ac6fcaa7863002fa67008021d4d7babe3c351cd4b9843716d30",
             "type": "release",
             "version": "0.15.2"
         },
@@ -1160,6 +1292,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1169,7 +1304,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "97a46fc4a2b06e0ba56a6a54effd53caf2013692153e26b956344b6fb334e64c",
+            "sha256": "7b941a21aa220556c996cddd8b4c3f6dfdb91675696c0ac7fd4e097931d64c97",
             "type": "release",
             "version": "0.15.1"
         },
@@ -1186,6 +1321,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1195,7 +1333,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "6d3abd2f3d4198c954c877e24fd70345ebda0ac1fb3cff4af2c3799c58976400",
+            "sha256": "508ca8dbc0bcf8ec4d2f3bde7b2862629cd6f86327b5d08f963071e3ea38c082",
             "type": "release",
             "version": "0.15.0"
         },
@@ -1212,6 +1350,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1221,7 +1362,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "11e0d3a1a84cb2fe93605cbf89be184f105d908451588eebca74aa628977290c",
+            "sha256": "a5140f353812b33ec6e952b31d6d5017eec8275498f3232115eff81d39d64dc0",
             "type": "release",
             "version": "0.14.25"
         },
@@ -1238,6 +1379,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1247,7 +1391,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "3e394dc540b62afe7b8a82183d8fce7ef136565beb106df592d717517ad1dc0b",
+            "sha256": "b86e8737a356748daf32ec3c48304e4a9a63e92ec02691021c541331813d1c04",
             "type": "release",
             "version": "0.14.24"
         },
@@ -1264,6 +1408,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1273,7 +1420,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a962570b6bcd97fa3c78c971bfee774d304c88deb765945b0597160622cfe094",
+            "sha256": "6b4c86e717bb3c19c70bef82d04a646555955ae19b87f1db9cee17cfc9bd80af",
             "type": "release",
             "version": "0.14.23"
         },
@@ -1290,6 +1437,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1299,7 +1449,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "0ee4908256df536eb9b67881663cadb4545e0cc035b49144c81510084ef85a4f",
+            "sha256": "1492b380ba7d82990421f9ab3ba9c315f25755f5bb5c65836f550e6926f024a5",
             "type": "release",
             "version": "0.14.22"
         },
@@ -1316,6 +1466,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1325,7 +1478,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "014b15201a256eb5d66b9281acd082eb50dbcc5b28c004c20e2cb5613d0c7df9",
+            "sha256": "6a2d78ae76ab4f5a676904d2344a59fa519d604261605a69c2e81a278cef1dc9",
             "type": "release",
             "version": "0.14.21"
         },
@@ -1342,6 +1495,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1351,7 +1507,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "feda9b877c614cdb9339963a1f8ebff642f7670a63b628d77a90045b92347516",
+            "sha256": "53dc0c79b3684ddac13515db758fe5bf16ffd49372952cf29ed27485239c4360",
             "type": "release",
             "version": "0.14.20"
         },
@@ -1368,6 +1524,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1377,7 +1536,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "bee822819985536b0cffde15c28e7dc8a03e5f945218ccf2c4da356517b6d338",
+            "sha256": "dc9d7a012c5c179e71f4c2ff2ad0b6b3c6cf7908b2ecb2dda829cdfcbbf37fdd",
             "type": "release",
             "version": "0.14.19"
         },
@@ -1394,6 +1553,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1403,7 +1565,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "64991113b630ea722f223116289dfe68904f915be7cbf7e39a25015de44d1538",
+            "sha256": "1b0f13e2e275b45be3099f6c5e644f1d708eeb0354119c6e063bc56c550a1417",
             "type": "release",
             "version": "0.14.18"
         },
@@ -1420,6 +1582,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1429,7 +1594,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "59fdd53c8ac3269f72919373d8caf9c673acc90cf6bca244bd0dfcbcdeb646ae",
+            "sha256": "a116e5992e30275f8b4f6619c3dc4e2ea9b5cada86c4649d027e4054cc3bd1a0",
             "type": "release",
             "version": "0.14.17"
         },
@@ -1446,6 +1611,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1455,7 +1623,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "fde4f7e99b9160cfacfd5dceeb0299fb97109b1575d2da43936fe49252974fd8",
+            "sha256": "4047e1137374a19f1ee0d01236028dc34d8124fdec2b6f90686d8b68941d53de",
             "type": "release",
             "version": "0.14.16"
         },
@@ -1472,6 +1640,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1481,7 +1652,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "9f77e8f2bf4f5db6b435a45bc8b1f33d5694c33e16384e375fa5f124eb1cb983",
+            "sha256": "2aebdc9bfeef7292a4a01c8f88ed5cc3d98dca31d1c9da3eafd80cacd8b17a9e",
             "type": "release",
             "version": "0.14.15"
         },
@@ -1498,6 +1669,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1507,7 +1681,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "ee845452549d6c3faaaf5a017473a6a049e54e03ab4f2c563ed25ba25eef2928",
+            "sha256": "9092766328b38ce72adce449e2af637669d6920a0b183f5cc205612ecdb98a34",
             "type": "release",
             "version": "0.14.14"
         },
@@ -1524,6 +1698,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1533,7 +1710,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "4df987828b828a065df04e6c0355191d330930f1aa2dbabecfce5ebd9229e7e3",
+            "sha256": "a1686510774f6f842186f877d735b40a8cb5b78dec856599b13e05349fb724ff",
             "type": "release",
             "version": "0.14.13"
         },
@@ -1550,6 +1727,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1559,7 +1739,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "9ab7ba033de19c35ab53efdf1d2c7c75ae9d25b4fc05e6ada4a099e4afb9d1bf",
+            "sha256": "9caade0f636262af0c3ed0f3b801e0e03fb70949bf026c44af1a0b513be606ab",
             "type": "release",
             "version": "0.14.12"
         },
@@ -1576,6 +1756,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1585,7 +1768,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "f297d254cccca6274b320da9df18125ebe439ba9c97b06192644d39a4aec1585",
+            "sha256": "4e41ba699b1d3225056cecac507381dcdba943e5b91cc0517abf396322340a8a",
             "type": "release",
             "version": "0.14.11"
         },
@@ -1602,6 +1785,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1611,7 +1797,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "0748f191decbb817021dfc1dba1c20351aa9b6bcba97ac37893e3855d43865ec",
+            "sha256": "16c2023e62c7c414ec784ef34eac7771e55bba3be7be305a7336634fc5f80547",
             "type": "release",
             "version": "0.14.10"
         },
@@ -1628,6 +1814,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1637,7 +1826,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "75829616ab4d955eed8d1eb63330f57a21a1bd57f317c8d8ba27894678db21eb",
+            "sha256": "c56a74b72cfce52e4ec5ad2b9f1ab9b82bc60332714b17b19f0536f820d6f513",
             "type": "release",
             "version": "0.14.9"
         },
@@ -1654,6 +1843,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1663,7 +1855,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "9117196fda7f29f2740e45e2d228140be0de3539c7dfa6131d5d5aa27f575151",
+            "sha256": "08f401e5c5f365c8dea17eb6e9d51fa870983563297f6ff97eb5cbc99dad7261",
             "type": "release",
             "version": "0.14.8"
         },
@@ -1680,6 +1872,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1689,7 +1884,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "996e951192c64f5592f9eb59a722b3423e2a1cc378e61108608b1358b9827152",
+            "sha256": "0a0b23b0377903c02d78605d674a0084d741dc47b311249e381cdde188f06ee6",
             "type": "release",
             "version": "0.14.7"
         },
@@ -1706,6 +1901,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1715,7 +1913,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "6599a4615e32818ef14dab12055cd03008e2d3c6e5994f88cd6a1e20792220b4",
+            "sha256": "7b542f50fa036dd60f5ba9f5fab7d3aa936eacbaa29879d64229c77bcdd6d399",
             "type": "release",
             "version": "0.14.6"
         },
@@ -1732,6 +1930,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1741,7 +1942,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "cdc84b9cc8ec93bcf0e514ed0fc48cf1959dbc392f757c47ecb464f2a4a751ec",
+            "sha256": "7aa040ee4fafb81067b53c91657743db275c222d97dd45e60e00c18cabb14949",
             "type": "release",
             "version": "0.14.5"
         },
@@ -1758,6 +1959,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1767,7 +1971,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "ffff3e27b5e6eab750fcef2097158e17f430c2f93504f350ac5e46258f6a18ea",
+            "sha256": "15eb7f1a499503fd254fea5f842dace5a89cc3b9fbe614101e0c4adab4551c38",
             "type": "release",
             "version": "0.14.4"
         },
@@ -1784,6 +1988,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1793,7 +2000,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "89dd1a871a13c472fb091e0930fe08e998f668dced91c43b1948277266202cef",
+            "sha256": "856af559c46612a5141d5bd1b458cfa55a05900bb036789966607d3ba53b4ab5",
             "type": "release",
             "version": "0.14.3"
         },
@@ -1810,6 +2017,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1819,7 +2029,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "2bde6efa411cd41f3cf1f9c97a78648fff142c321d36fd60145aa78f6744dc5e",
+            "sha256": "81d7f98ee042199585e310a67519c065ee06f6cbe081a4e45ba546de73f6876a",
             "type": "release",
             "version": "0.14.2"
         },
@@ -1836,6 +2046,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1845,7 +2058,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "56ea2c4f2b3c0d81fb44d71a5ba1b157e358507a3d789cb816de20a606fda654",
+            "sha256": "825aec30bd0ee7434e91af0e7f2827117f4c1d31d58cd179a158e7578683fd49",
             "type": "release",
             "version": "0.14.1"
         },
@@ -1862,6 +2075,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1871,7 +2087,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "ea00654cbb6dde4c7c3f88edebf25ea869edfe5c8cc450297f51208e055ee4e0",
+            "sha256": "03985e08cb76c2eb93e3feb3d77e7d15faec40132e7eb95018042d6130d948ce",
             "type": "release",
             "version": "0.14.0"
         },
@@ -1888,6 +2104,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1897,7 +2116,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "3fdbccb6252c892d33a290a7fc8e03ae1f3efcb2d3eb083bb7ee37ab449632aa",
+            "sha256": "6e25c2d4a64990e2afca0ec0d32b25d0df21b594954115f68218be183210cec3",
             "type": "release",
             "version": "0.13.3"
         },
@@ -1914,6 +2133,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1923,7 +2145,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "56893e69a4c1f85341c07c0548334097c5a144f293b2c0d945a6dd367d972bb5",
+            "sha256": "60af41d34557ad762579c5f97082e271e112f69923278e83c2e2a733e5507441",
             "type": "release",
             "version": "0.13.2"
         },
@@ -1940,6 +2162,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1949,7 +2174,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "96c6dd1460ec1dfb31d3c9ca88721e11019c68cab4dad3076b8a12d80cab7bf7",
+            "sha256": "62cfba267eb5c8c67e5810f30fa151a52ce10c7bef6bb8655bcf6e364472352a",
             "type": "release",
             "version": "0.13.1"
         },
@@ -1966,6 +2191,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -1975,7 +2203,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "ff7e6cad8dca40b798d412ced7291eac03544193d353b2fba398c5d2e0e6c461",
+            "sha256": "9b7254971a7e79233ac5625323dbfe27e7723d33fb144ccbe466df8d2bb3e42a",
             "type": "release",
             "version": "0.13.0"
         },
@@ -1992,6 +2220,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2001,7 +2232,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "d99b12fefea8820a34c73cd256d6b1f0c6989d7bed037affa142865f45e1a9be",
+            "sha256": "0fa3ab646127d65cc71778cb58551afb94aba6517f3463098672a5aaa6c1062f",
             "type": "release",
             "version": "0.12.12"
         },
@@ -2018,6 +2249,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2027,7 +2261,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a07fadd6992889e9ab7f324a4da0222b2c7fbbfb01dafb4ed280418079c9d0f9",
+            "sha256": "77d6b8fb4c6318cbec3ab8b6e73639fae9c517f089128df3c7c1d3d5575ea096",
             "type": "release",
             "version": "0.12.11"
         },
@@ -2044,6 +2278,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2053,7 +2290,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "b206eeae14d0b7aa4b13bc83b866c1e3701a9d443fe3aeaceea339ed26a85776",
+            "sha256": "090c58243c603387ba92b39ec52710986b8c0026cf55c3b33ab0427c269f086e",
             "type": "release",
             "version": "0.12.10"
         },
@@ -2070,6 +2307,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2079,7 +2319,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "bac09607d3b511830cdcc55dcc862ad19a51e264cd8aa9290f8d9aa9aa9df14b",
+            "sha256": "d124c72c14ad1017c0ee47159d6d080c25f69678514e80ad172bd2ca96c41c01",
             "type": "release",
             "version": "0.12.9"
         },
@@ -2096,6 +2336,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2105,7 +2348,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "db925dfb7e0294fb894669204b1a864d4c4dbd0adb41aba4b55ed91d126a882e",
+            "sha256": "ef6016fd75446614ddc6f1a5219e899bcd65fa403147a33e934fdfb1cf39e2e5",
             "type": "release",
             "version": "0.12.8"
         },
@@ -2122,6 +2365,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2131,7 +2377,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "3c067c31e7067749f6e71720e03bb280cf06145a5ebe7df92065a2288c78ce6f",
+            "sha256": "b71429ed1f7939e18f1cec1d4518aae6f31e154e6fbfdc6173eaf287f12e4307",
             "type": "release",
             "version": "0.12.7"
         },
@@ -2148,6 +2394,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2157,7 +2406,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "ea7c3217efc750345a0de4a0c21b0cd06d92547fe486897199fc5c275f37e1b7",
+            "sha256": "4f78474a56d767fd5d8d0b54206216d4edef0ad7323ce99f857def1a77aa6950",
             "type": "release",
             "version": "0.12.6"
         },
@@ -2174,6 +2423,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2183,7 +2435,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "0252cf7fadb2fe5082672ae5d889a29f63cbb44b11e67184f75e664ed8c9f6be",
+            "sha256": "9fe877d144b5b2e96868511e389b95cf13df4d08ff5b3884301c27a278413cbf",
             "type": "release",
             "version": "0.12.5"
         },
@@ -2200,6 +2452,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2209,7 +2464,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "c239c4fc71c187cbd238f6c2a7dee36c7cf966dc62f6b79f6ff5c3ff0300e108",
+            "sha256": "19ec35cd132c6d57e602dfa7c41859d4f68339e5d96861302f0074c322b4e82b",
             "type": "release",
             "version": "0.12.4"
         },
@@ -2226,6 +2481,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2235,7 +2493,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "752b57932e91204da4f9a372abe319a5d7ebc5c52dbd38f8ac1fa142be963238",
+            "sha256": "2123f1217619f1c308727bd33e1907b3d2bf13a78f13b6db1d58a69b61e4614f",
             "type": "release",
             "version": "0.12.3"
         },
@@ -2252,6 +2510,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2261,7 +2522,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "c57cb1a4eed6f4a8d4caae3babbac81df1d0e678fd7193d3853787f0a80b8789",
+            "sha256": "9319917912a4e06db7caafd1d41bf2680e8da7c19d3cf4a8952bcf58254eb3f7",
             "type": "release",
             "version": "0.12.2"
         },
@@ -2278,6 +2539,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2287,7 +2551,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a823b88b26949f2a73a31a09cbe23947ec4c9dc7727b345d57bd101c8be5d718",
+            "sha256": "8175f73e6298c1cb2f8910fbde4537e7c2c4ef74fc6932dc449a8b02daee66a6",
             "type": "release",
             "version": "0.12.1"
         },
@@ -2304,6 +2568,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2313,7 +2580,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "8e47b7ca957409288771e56aa75e6cef2ee5ae1af4abe386f699516345bb4107",
+            "sha256": "c8c9202efc4d55daaea7b957a772d9742e6468533d0456ec1e03dc53f965c412",
             "type": "release",
             "version": "0.12.0"
         },
@@ -2330,6 +2597,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2339,7 +2609,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "972d3dd0f63b3192bde243179dc9d1d65896a720cca1c07dedbed0698a3ff84b",
+            "sha256": "d667ec7a2c0d7ad27ffa2ce789e96b2a764c1fa1f5c32a8a86d858e4ae93a2a3",
             "type": "release",
             "version": "0.11.7"
         },
@@ -2356,6 +2626,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2365,7 +2638,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "7c36a9fa01a3e6917643bd5fbdef82c8a2f887aca2e9e3b22a2c9a1ce71dd6f4",
+            "sha256": "5516006b6d3f82642d3a2b24a7c80c93d86ae77788a96af54d55b8dfab9500cb",
             "type": "release",
             "version": "0.11.6"
         },
@@ -2382,6 +2655,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2391,7 +2667,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "9a724d9a7a896ac9405cd01ce76d66e75766b8d8d198cb4c54a4b9d4235bbac2",
+            "sha256": "331fd6713a90422411076a8cba2d5d88e389b7a09644933d96bdb37e5a23cf4c",
             "type": "release",
             "version": "0.11.5"
         },
@@ -2408,6 +2684,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2417,7 +2696,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "2850491f14a4853a1875a483b73554582c16649bef4a3c7aa1629c3da87d2696",
+            "sha256": "b13c83c882180660f0b95e6092783a7f6f7f2e843416a3f9eb737c5be95b5ab2",
             "type": "release",
             "version": "0.11.3"
         },
@@ -2434,6 +2713,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2443,7 +2725,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "0971c16b99fbbe72d2d242f4a8ec13036d722f560b0eef793ab009029e7a0c6d",
+            "sha256": "4f76749425f5c54d92bbd3ec111ae408642ee85d299227066793cf8f29a4ed37",
             "type": "release",
             "version": "0.11.2"
         },
@@ -2460,6 +2742,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2469,7 +2754,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "48f05818092e4665c325dd22ec04475729f140ceab1a333ab75b99ddebff4ff7",
+            "sha256": "e03e1aa3292be71dccf69c409cf6390ab9176ea76ccbc5d2a050086234be1c8e",
             "type": "release",
             "version": "0.11.1"
         },
@@ -2486,6 +2771,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2495,7 +2783,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "5feb939a80194f53df2bbf3e085034ef75fa0d361fbf18b1dc77044540a1d7da",
+            "sha256": "2a53dbee8295d6e91e1e767bc7d87440472f136aa47e29bbfe798d0e0cb040be",
             "type": "release",
             "version": "0.11.0"
         },
@@ -2512,6 +2800,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2521,7 +2812,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "480299f149ba13d0afb3891fd0d01210381a07c91d5317ff587e1f1982b89f7d",
+            "sha256": "dfc5179d9c09b87d49067653075627d3b78cbf43b9b2da44a6cd8c4260077432",
             "type": "release",
             "version": "0.10.8"
         },
@@ -2538,6 +2829,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2547,7 +2841,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "b3829a035ddb619dcede3fb98e4344e0ba701f56a5b2a45fbf331127795f268a",
+            "sha256": "56ea9d7ebfe00c10af0f893dca7d5aca374d59a1a7ba3a782e96cf3c73ee5705",
             "type": "release",
             "version": "0.10.7"
         },
@@ -2564,6 +2858,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2573,7 +2870,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "e679d8f1e1add7ece8ad0692067a8fff415a71a41cc4979f7fa7667495d6cd48",
+            "sha256": "3559ab8ffa1173c22b8d01eb748f3b83298af71d32a0e19a5125276c528c33f9",
             "type": "release",
             "version": "0.10.6+build.214"
         },
@@ -2590,6 +2887,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2599,7 +2899,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "bc2d356477b1898b0c761cc819329fdc5b751bbe31433d02e93459ae9b4fd964",
+            "sha256": "691ca834b2416d54c8ebf1ee1414c3fd5089cb6dc53c341ca99da41a71b717b2",
             "type": "release",
             "version": "0.10.5+build.213"
         },
@@ -2616,6 +2916,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2625,7 +2928,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a83d948f07743ee1590ce66bdf1f7271b2be5a1eb016f6f788d6022a76f30949",
+            "sha256": "c7bc47018aa363ede80f0bb01b3de8579e1da566dc3153ae6e7e4045278cc45c",
             "type": "release",
             "version": "0.10.4+build.212"
         },
@@ -2642,6 +2945,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2651,7 +2957,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "f52a0f74f89d1f4dcd97c1ce0292094f949e9223a0ddf8dc482eb90c02577681",
+            "sha256": "b3f592109c83079e3ea69d8aa4b1d585a9df8f196986b3875513fc520b00527e",
             "type": "release",
             "version": "0.10.3+build.211"
         },
@@ -2668,6 +2974,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2677,7 +2986,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "86b46939d88e4bf9becdf46e1ad2f01963638bad0a1c82d9ebde24a9328f1e9d",
+            "sha256": "010a468c72e5971277cc4f89290e1272782c35c393f7350599d0dd71920c92b3",
             "type": "release",
             "version": "0.10.2+build.210"
         },
@@ -2694,6 +3003,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2703,7 +3015,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "70715784ed94b2e8e85a77d77384c124654e97ad49c78e1481e1ceaa2ed99d51",
+            "sha256": "39beb15e4d6533caf8b27fa6b14037c9d8e71b53f80aa088096c7481054d565a",
             "type": "release",
             "version": "0.10.1+build.209"
         },
@@ -2720,6 +3032,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2729,7 +3044,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "7a61dbdfae7a276df1b564726b421f95222492b855295f87014e350098ba51a7",
+            "sha256": "5a658fd1f9f44ec1893585608ea0ea5285bbba7b3305d17e68d971783f46ff84",
             "type": "release",
             "version": "0.10.0+build.208"
         },
@@ -2746,6 +3061,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2755,7 +3073,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "1013ea0b3947d5ca3208a9c4883b12627f26df6d30725554d755359cc9f8a971",
+            "sha256": "e583500a4433b76f1bb7fda48d6e11c21b6b2b075c4d68e8424cfb2da2686d79",
             "type": "release",
             "version": "0.9.3+build.207"
         },
@@ -2772,6 +3090,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2781,7 +3102,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a9fea700d2e85083774a1ebb112ea1e143e88abaf8f90ac960016efc9d6e37cd",
+            "sha256": "ad183f6481aaecc4823dd923ca7ee4e8931f715e1e2b3d83b5283381fc3a230a",
             "type": "release",
             "version": "0.9.2+build.206"
         },
@@ -2798,6 +3119,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2807,7 +3131,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "902a7feeaa6d368f61f7cb58ac8eec40bbd4278b8e26019a8108740a52d2cfa5",
+            "sha256": "0b6d096e7c22448913f9809e0547eacf179f80dfcac8fb76ac61696fc7230bb9",
             "type": "release",
             "version": "0.9.1+build.205"
         },
@@ -2824,6 +3148,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2833,7 +3160,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "d80d96629ab24ac99f7dd6751adfa2d0c5e626fcf1aa97ba7a05c6fdc919a79c",
+            "sha256": "7c0911c0a793662280ea32288213dc2a2c668deb7bd9a05fb9ce2913ed77f864",
             "type": "release",
             "version": "0.9.0+build.204"
         },
@@ -2850,6 +3177,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2859,7 +3189,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "3e91d7984a40a7316a769a0682799897711d19028c6372d2776e3856f836a768",
+            "sha256": "8b38e36defb7272b17d11bedd6e6e2a2e5d9b75f1a699bed8499b222c364f507",
             "type": "release",
             "version": "0.8.9+build.203"
         },
@@ -2876,6 +3206,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2885,7 +3218,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "490d7aba9340a2c271bd7cdf570c46de947dc32ff013d2ab5b05ae7750cf7ecc",
+            "sha256": "a8f86772db7fc515bc77f44ebac5d1286dc6bc15eae77baa239942c2eacaaab9",
             "type": "release",
             "version": "0.8.8+build.202"
         },
@@ -2902,6 +3235,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2911,7 +3247,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "49b2648a73224ca113267bf25d18485061e53583ceefa1f6251841d2c4a3854e",
+            "sha256": "11507f4e87627c6474696f45cf0711ac801c6c0da4d386bc626ab02a72ddaba8",
             "type": "release",
             "version": "0.8.7+build.201"
         },
@@ -2928,6 +3264,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2937,7 +3276,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "fc4ed513de75d6b21bbe7b6dd040ff4511760ac22ea8a2a27d6d76ad35485a3f",
+            "sha256": "3cf20fe455b72f430332c207493473621c536cc9aedc9b7cb860ecc8cf0f0d95",
             "type": "release",
             "version": "0.8.6+build.200"
         },
@@ -2954,6 +3293,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2963,7 +3305,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "c8244f5291fa61d67c1fe9b62949e07b66200539f2f8b0a6b34c7871835f2e1a",
+            "sha256": "561269e3b83467ec9142f669991cae5a99418a5bc5e72902a2bcbaa6af29c68d",
             "type": "release",
             "version": "0.8.5+build.199"
         },
@@ -2980,6 +3322,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -2989,7 +3334,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "cf07448bb57201223286620b2bd94eacfa44e204e53735faad86f89c4d891e88",
+            "sha256": "add3783b5929141149204efaf0c311cba6ed28469ab5ddaf42f68081f43a0148",
             "type": "release",
             "version": "0.8.4+build.198"
         },
@@ -3006,6 +3351,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3015,7 +3363,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "05e1578a8c33cdd9146296109784da0cac682ab467a8012ac73d0bc7f95fd43d",
+            "sha256": "90f5b1d1f163f1d796fb2a4c4ff4bce88835d98d83a22d61d376d37b1078229a",
             "type": "release",
             "version": "0.8.3+build.196"
         },
@@ -3032,6 +3380,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3041,7 +3392,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "bc351d8411507c78b00e22fd7066118f264cd21bb61cf6c9b38177fb010279c8",
+            "sha256": "1940081907e6b0ad833b33955e40da66632de84ef07b0fb07eec89567e8cb241",
             "type": "release",
             "version": "0.8.2+build.194"
         },
@@ -3058,6 +3409,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3067,7 +3421,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "6c33267f3d69ff060340c91652f79bfce08cfa5f1f135ede967b37fadcc62420",
+            "sha256": "b3cb149e4eff7e3442a432d2f40724d450376a780b25f38c9439bb634b229d71",
             "type": "release",
             "version": "0.8.1+build.193"
         },
@@ -3084,6 +3438,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3093,7 +3450,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "36479fc363c8ce439df604336fa23e171dcf1630bd2c536003c31c487d0d3ce4",
+            "sha256": "706fb7e241c0d2eba73ae293444568674e2796bc154fc8a1dee40402db4acfa4",
             "type": "release",
             "version": "0.8.0+build.192"
         },
@@ -3110,6 +3467,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3119,7 +3479,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a357c2946b6c8b80469da085a080d7a3621427bcd7861941a5f90c107e7b38b6",
+            "sha256": "8906a5bcefc0853e06d7e3a1c02306c80ec86bc6180e17275377016854b86b7b",
             "type": "release",
             "version": "0.7.10+build.191"
         },
@@ -3136,6 +3496,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3145,7 +3508,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "f2adfdca255d08f2a2a564708a652a7f11730ddf4f2d89aa2650ca3a4a6aa676",
+            "sha256": "06720a14ae79e3627af7681cd2f4defd92e6bd352b0a9d56bec86f09a4684065",
             "type": "release",
             "version": "0.7.9+build.190"
         },
@@ -3162,6 +3525,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3171,7 +3537,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "4a736379d4b56e887706fd2eb68a1ba6627832921fc9262c09de36b1fe8f4712",
+            "sha256": "fb94827aa51432723d08573b618c95815b44a1d8b467fc65fa0232b96c8e9127",
             "type": "release",
             "version": "0.7.8+build.189"
         },
@@ -3188,6 +3554,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3197,7 +3566,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "8bcb31f17a0e1a10cd3b54f9d5d5d5d2755f09299ba6b943be5b53b5a7f8ee74",
+            "sha256": "6b6e2ec4bb097c53d4472bb5ee9133a6fc99045ba5b19fe8447b14f6c8861c19",
             "type": "release",
             "version": "0.7.8+build.188"
         },
@@ -3214,6 +3583,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3223,7 +3595,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "c0d6ec6995980c7da72360687abacb736d24c8d9f0bdfa267c1b53230f37e29a",
+            "sha256": "f82428965d5c3df08c390df84019a66084c4d8546284672b2593148d7819cb34",
             "type": "release",
             "version": "0.7.8+build.187"
         },
@@ -3240,6 +3612,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3249,7 +3624,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "544237242338fe579b1e199d1ee9e5dfbcef285dd0ab9c4409d53bf4c5036c12",
+            "sha256": "fe4c4e20c1d1482b98b7e896b543f57cb875cf55b2a99c69adf4d814e656bc45",
             "type": "release",
             "version": "0.7.8+build.186"
         },
@@ -3266,6 +3641,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3275,7 +3653,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "3ff17713a38e62aa4a2a5f26520ac9cbb5baa2b3312d57902c7dcf92d492593e",
+            "sha256": "f685208d6ebcc6962024c0e51e8aa1b290a24a732b5e1372e32f827e83e30ac2",
             "type": "release",
             "version": "0.7.8+build.185"
         },
@@ -3292,6 +3670,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3301,7 +3682,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a22f1e1b3776d8b1b6e266ad98288823814e540661dbe933d2de8e9a292108b3",
+            "sha256": "0baf699872101cb25525d829260ac428d5e27fca29b17100a88abcf28d60b9cc",
             "type": "release",
             "version": "0.7.8+build.184"
         },
@@ -3318,6 +3699,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3327,7 +3711,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "6d3ae8aef86e76a298d8c4ff9c7697a373acc075ff8065289486bedb10ab7614",
+            "sha256": "c1331fda701ac4b567c699c668c016c22adb25c8ea22ddaf3cfef1979cfb1a18",
             "type": "release",
             "version": "0.7.7+build.183"
         },
@@ -3344,6 +3728,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3353,7 +3740,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "74a5346474f3229b21836f833aaafe184f83cf339f53e575429654e539614fef",
+            "sha256": "e249f462b3505b2f2276237ecf6a873208cab12c0dfb34f72f945e9e9fddaf58",
             "type": "release",
             "version": "0.7.7+build.182"
         },
@@ -3370,6 +3757,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3379,7 +3769,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "63c105e429127111825307ee14e8195f95c8f96cc3a1306c40e1e5e0ae9f2b19",
+            "sha256": "c5ac5ffa6961e004f73a74381a4b789832046943997fb342f275a773c679cc3b",
             "type": "release",
             "version": "0.7.6+build.181"
         },
@@ -3396,6 +3786,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3405,7 +3798,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "d4563aa3322a767d5d554ec421850e1cc380910b854dc9b6fec3032d22816fe8",
+            "sha256": "ab4234df7d7c27770751908e5c460ee5ff3a1eb137fdba7a09d58a6a3be5b82e",
             "type": "release",
             "version": "0.7.6+build.180"
         },
@@ -3422,6 +3815,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3431,7 +3827,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "5c2da9da282dc092ed9ffb48d231b7316d1436532a48c14903bb238c4da9c68d",
+            "sha256": "d679b5ad97c2e362ee0863d08561b8e6c3cdcd55a157c0ac95066921cfd63c17",
             "type": "release",
             "version": "0.7.6+build.179"
         },
@@ -3448,6 +3844,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3457,7 +3856,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a27e38e70ec829616b05400f7d3bfbf82a3d8f705e6a18fd3dd6b9390fe8c3da",
+            "sha256": "711a983d5eeda6a0ea6a4e0075b5b349a59c027763e71c97506f5e6d85f659cf",
             "type": "release",
             "version": "0.7.5+build.178"
         },
@@ -3474,6 +3873,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3483,7 +3885,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "53b55486c1c53b745200d37c6b4d536887df7c1fcac08074fce7673692e97d9c",
+            "sha256": "b8dda082de95940539acfc5866833bc9e70e343952bbd0f4235e5cbf65626960",
             "type": "release",
             "version": "0.7.4+build.177"
         },
@@ -3500,6 +3902,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3509,7 +3914,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "27957c3fca10cc5385104292ee00fb88031895127e2586b2f15761d69e9509cf",
+            "sha256": "5895d1dd0faf902d74a78f0fceea8c64d9b85468cccf1f5605cdf3b9aa731caf",
             "type": "release",
             "version": "0.7.3+build.176"
         },
@@ -3526,6 +3931,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3535,7 +3943,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "08b983f6a23817440dba7d0601d7787f9d298e0958e6c77bf366bf5faa6bc10d",
+            "sha256": "4dd7b3df2890142b2f1a6ec9261b81a0f09c3baad1b563e7ec1c9b05960e84f2",
             "type": "release",
             "version": "0.7.2+build.175"
         },
@@ -3552,6 +3960,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3561,7 +3972,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "1f7541e0cd87dbc0178325f7fac0fa5084b5224fbcb545ff579c1837a9414d41",
+            "sha256": "d65f9d95a612dae970e569d972c84c471ee655284a842b8106d91776b1643fd4",
             "type": "release",
             "version": "0.7.2+build.174"
         },
@@ -3578,6 +3989,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3587,7 +4001,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "3537a46e93a796e8bf45e681c7ad760674e6effcfb04f552af482acaeb0a10be",
+            "sha256": "a9c8310a3625a929c42f98053792d59976bbb2eb0a93463cd08bfb187a2880c5",
             "type": "release",
             "version": "0.7.1+build.173"
         },
@@ -3604,6 +4018,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3613,7 +4030,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "6391412e126f91fcfc847f04526161dc391e7d2cb6f5a50501be27dcb9331e31",
+            "sha256": "9f4b0e45842e6417281bc194ff5aeb953bda06c64ea2afbeed00e8da8db3ed66",
             "type": "release",
             "version": "0.7.0+build.172"
         },
@@ -3630,6 +4047,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3639,7 +4059,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "271d96d03135bcb51c96321d2cdb1f5c5d92d795cb3ce2970da7519aacd21da4",
+            "sha256": "3f53b4cce86d30cc5e95a7d5416b65fb35d2aa54ec03982691bef507bab8caa4",
             "type": "release",
             "version": "0.7.0+build.171"
         },
@@ -3656,6 +4076,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3665,7 +4088,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "55be7040c2f4487f6b6076e3882822613b848cdf049569f3b23db83d63a7afac",
+            "sha256": "861455d95f47c789f0ca17163fd82bf958ff7f01b243b91e81867ccdf03c7b4a",
             "type": "release",
             "version": "0.6.4+build.170"
         },
@@ -3682,6 +4105,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3691,7 +4117,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "f627cae093ae100d91b3ea4b7778c830790dcab70329739d5a28b88d686f3a21",
+            "sha256": "1f6d68343ebfcd3b5f9028b541e9fffd1a9d1865bd7a01f1a5f2fa069276673c",
             "type": "release",
             "version": "0.6.4+build.169"
         },
@@ -3708,6 +4134,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3717,7 +4146,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "0ee2d2b5ace797254e0bc0245c30c737ad0e4996b213f567087b7b8279856bd4",
+            "sha256": "670efe12b099a7614fc3187c1df7585d34bbd4bbcb97a3902e724cfeac53a1fc",
             "type": "release",
             "version": "0.6.3+build.168"
         },
@@ -3734,6 +4163,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3743,7 +4175,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "ac5fae279fb6a68b4a0b4185980f7dccb01022cfc71653a3a584986d1b2ecc06",
+            "sha256": "6843702257239316caf30abc5fb2846ace0c4328a4a1bb04b6acbdb1b4aac9b3",
             "type": "release",
             "version": "0.6.3+build.167"
         },
@@ -3760,6 +4192,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3769,7 +4204,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "ed08413683bd76847a9f4cf17d19f8c8f2cf6a82cbbfd8f525e2bc598735382b",
+            "sha256": "610dfce68821d039b6674563e5fecf5d72dcfd74537099bedd0dcd0cd92d0f24",
             "type": "release",
             "version": "0.6.2+build.166"
         },
@@ -3786,6 +4221,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3795,7 +4233,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "0369b0482c15720ebe450e0945fbaaf9e9f4c4053f34f87323085e3ef2039db6",
+            "sha256": "34f5a2afd8311bf4c8b319865986e058d855b98a143cfe2386c830988cf11a5b",
             "type": "release",
             "version": "0.6.1+build.165"
         },
@@ -3812,6 +4250,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3821,7 +4262,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "4c7b4a9d83622f6b39feacccda93835662aa3ba8a82b4e11011036ac9ac9c120",
+            "sha256": "c991bdd3b3925523e379d4a4182c52cc276bf7915e5dcc20c863146477c4515b",
             "type": "release",
             "version": "0.6.1+build.164"
         },
@@ -3838,6 +4279,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3847,7 +4291,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "b5f89cbfa92b85e31b5c5a710f0161ec6127056015b1fa13f09b423447884817",
+            "sha256": "bb5830876c2288ede0f7e7196b135e69d0db959059c97dfd0c4a8b5d15567775",
             "type": "release",
             "version": "0.6.0+build.163"
         },
@@ -3864,6 +4308,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3873,7 +4320,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "e967e1c98388db55c91286bb6a23f88004b4c19d7c98cebeac29114d48b0121e",
+            "sha256": "e620fae8246054e1a36715f86a12a0ecd17fde99123bd3092d6ffee369acce4f",
             "type": "release",
             "version": "0.5.0+build.162"
         },
@@ -3890,6 +4337,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3899,7 +4349,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "f2ced4ea0456729e4c071452681ba7d75dc1b24359bedb1df40e0b54f0ecafe8",
+            "sha256": "2c77416b9b16cfdb04c690dd49dd4cdad0b0efdb423fad1fb8be5dce2f7da343",
             "type": "release",
             "version": "0.4.9+build.161"
         },
@@ -3916,6 +4366,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3925,7 +4378,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "2b00e778d172ad11c7f3aba13017e5be1ae197e300ab76276f2ba579c34b47f7",
+            "sha256": "096a50ce53ef742bbc016f96b5999e026d49677f6037322a3b57aecc612f44a1",
             "type": "release",
             "version": "0.4.9+build.160"
         },
@@ -3942,6 +4395,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3951,7 +4407,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "d479cc0ecc05d41d47073b0bb9f873a7f8a4858a52f32b8890211b0ae53550eb",
+            "sha256": "31502bc5e56ee109b3dc592943e2e175b9a652616370ecccddb3935e08c38d12",
             "type": "release",
             "version": "0.4.8+build.159"
         },
@@ -3968,6 +4424,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -3977,7 +4436,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "c8f87f5b91fa42536ea41848f962a909922ac41fc074625d92ca477575b54917",
+            "sha256": "5b5d4ca768ba14769e3c2c50cb43b194f340626d9ff12a48b473b2511c662069",
             "type": "release",
             "version": "0.4.8+build.158"
         },
@@ -3994,6 +4453,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4003,7 +4465,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "b00450974db633bec5929ebe02f6768437ac7a0060669a17e760ee6f7a0bbbdc",
+            "sha256": "776f11569b1515a687b3d73ee40b65285062aedf89d9ef106e74e261922f3315",
             "type": "release",
             "version": "0.4.8+build.157"
         },
@@ -4020,6 +4482,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4029,7 +4494,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "97eee64c1b4bb35f8b25950e368df497be6c54dff05a667a374d35f1990e9347",
+            "sha256": "4d2b8aae843ab70d7dfb52e00b3a3a4f8b49afecea205c50588273f36ae9dda0",
             "type": "release",
             "version": "0.4.8+build.156"
         },
@@ -4046,6 +4511,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4055,7 +4523,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "3d36095eb99c5383b26bf57f32f515ff064c6c16ecdc03e329d7a1d2bc070593",
+            "sha256": "ae122c1a5d7ae71361812d8f0c0ec4da4c2ea582e3284e08dd8304d9b10d2ac7",
             "type": "release",
             "version": "0.4.8+build.155"
         },
@@ -4072,6 +4540,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4081,7 +4552,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "7e9f9d3ba36e392ffab517d3ccde5d92b4b95a7f59cd0c56388c0c683a6645dc",
+            "sha256": "06511bc651c9bd5041f417bb7f85b8f900ea7b6eebe3e8a02bca71d10f69f91b",
             "type": "release",
             "version": "0.4.8+build.154"
         },
@@ -4098,6 +4569,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4107,7 +4581,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "9dd53955305b04893e5c986b576cc6f7c983645f0c9fb218fd6d796af59d92e5",
+            "sha256": "7fa127de4301c785aea2cbabbf69737205337b7fdc5dfaaa4dd9e9c44710dac9",
             "type": "release",
             "version": "0.4.7+build.153"
         },
@@ -4124,6 +4598,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4133,7 +4610,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "952db49272cfab3e4437b2be86f033a246e3b1e7f4ad9c58b450f80ad5a69c00",
+            "sha256": "a5bde2c50bdd527c5203e3ffea1ce125fbb7230d1059bd7ae7ae937bfde60dac",
             "type": "release",
             "version": "0.4.7+build.152"
         },
@@ -4150,6 +4627,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4159,7 +4639,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "5b2a1080454b3c9902bdbf6f0d725a341fcedcc988765a0c9b47556f83fc89b0",
+            "sha256": "1f3c2c33d2dc96b718267f4eda2e46371f8266f06f021f3c3901c2d2f8b41abd",
             "type": "release",
             "version": "0.4.7+build.148"
         },
@@ -4176,6 +4656,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4185,7 +4668,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "baf9cd673d2ac38deaac55dbc3d6c555d0074c9991eade603fa25e2bc227fe80",
+            "sha256": "252c16077581297b08f355263466e625c87306ed666b82a42a5dc10b97b1f88d",
             "type": "release",
             "version": "0.4.7+build.147"
         },
@@ -4202,6 +4685,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4211,7 +4697,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "ad47f85d057a563f3f3ca962214988875740ea0dd2f44b20a95f315592d3e096",
+            "sha256": "f93067790c139d58f1a705fd1c419eed8f90c8d2b176395fa3f04b39516a9fb6",
             "type": "release",
             "version": "0.4.7+build.146"
         },
@@ -4228,6 +4714,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4237,7 +4726,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "0022fd3e36520e814e0d27c6b492b7790e58dac81e1dd66e8cd8bc5e3b4a408f",
+            "sha256": "88604576ae014731bdf8d0699417c41d5e961cdc29f6f33d92714f75137a7c6d",
             "type": "release",
             "version": "0.4.6+build.145"
         },
@@ -4254,6 +4743,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4263,7 +4755,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "669ad423cb5e2ba530b65c3f1d0b59e2faa89c6e5c8d4d12666a6af1ddd7ef28",
+            "sha256": "10243b2d24166118d559d3a9f2bc416710c7a3027d91ed656ab401016c75d492",
             "type": "release",
             "version": "0.4.6+build.144"
         },
@@ -4280,6 +4772,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4289,7 +4784,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "5483d8433b13e68cde6d555e8119fcfd280e222d0f262428775c7dc0b84fb5d3",
+            "sha256": "92581db146e4425fe62536979e9947e8a549fc4add9ca61102dde5649fc13069",
             "type": "release",
             "version": "0.4.6+build.143"
         },
@@ -4306,6 +4801,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4315,7 +4813,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "36d21fbec194914e8c67ba43bfb31518ae7beace4931d36ff55176d171972f38",
+            "sha256": "b0dd2b53128d4900ae8289f80164f8beb593b702c40ca93a62cc4e2f005e44f7",
             "type": "release",
             "version": "0.4.6+build.142"
         },
@@ -4332,6 +4830,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4341,7 +4842,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "07b2cffa3c08d2e939a3a0bbf6aa0c44bd635a7d3c4b274d0aae4cc0f947997b",
+            "sha256": "cfa9973acc3603f060da02a9355fd51971304aad9586e4b5571ddff173602255",
             "type": "release",
             "version": "0.4.6+build.141"
         },
@@ -4358,6 +4859,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4367,7 +4871,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "284b06852444e5e56c272a1d550b581dd1c69ef54245cfdaa6276cc8c552115b",
+            "sha256": "31fdb304f72437a61c462d1a4ef49ccc7079b419a607de3adec445005a3f05e1",
             "type": "release",
             "version": "0.4.5+build.140"
         },
@@ -4384,6 +4888,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4393,7 +4900,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "4b0def05a49789b65d865ee701bc2d7247defa8c2baf5b9b7ee8bd584c42aba9",
+            "sha256": "1c3f2d80f9185806125453d095e2a92bb8c373c2e2a395afa51bfc927c435662",
             "type": "release",
             "version": "0.4.4+build.139"
         },
@@ -4410,6 +4917,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4419,7 +4929,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "e46f471dd4a48f205cab330dae6e48f76979a02fda4246008e5b6fb87721e88b",
+            "sha256": "68b295cec64675ccb60a3a3380fb6b650abe25e59f7f2fdc264978ff6bd5ac0b",
             "type": "release",
             "version": "0.4.4+build.138"
         },
@@ -4436,6 +4946,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4445,7 +4958,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "3b94f46e1fdb03efaf68ff89e1b02cbcdd9f7649aecf3d2775c0d3e4cafd04d8",
+            "sha256": "dfee94cb8edcfd628f004ad4626cce4cbfe23c7c13befc6e38d300083a6f7355",
             "type": "release",
             "version": "0.4.4+build.137"
         },
@@ -4462,6 +4975,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4471,7 +4987,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "487924bc49a0a4a1a299ade363fa3302e9edeec7a01ba503cfb014176638eb06",
+            "sha256": "952050475ab08ebd9a208767111d69eabbafb49f5c6f3650f81f3c8fb1059075",
             "type": "release",
             "version": "0.4.4+build.136"
         },
@@ -4488,6 +5004,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4497,7 +5016,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "e977c26604264c8195d570ff179aacf578c4851ae78c11771f8d8fe61341ac25",
+            "sha256": "1452073bbc826e7cbcd04489c52d944232fa5cda8d7984d4d3fde193c3e8967e",
             "type": "release",
             "version": "0.4.3+build.135"
         },
@@ -4514,6 +5033,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4523,7 +5045,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "ce8732e153b05359403b979c6885e70ab3b9c93875601a28988132f842f5d0ca",
+            "sha256": "44d17b73d8dec7c04e5a483151d54d57738470eebe9d34a998c80059f6506ed8",
             "type": "release",
             "version": "0.4.3+build.134"
         },
@@ -4540,6 +5062,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4549,7 +5074,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "dd96d6521ee12326c8784fca92f445c8323bc98bffe941d8c08a71946ef29791",
+            "sha256": "f0229baded2bbcb286ca3dd633ade3ba2243ac6bc17504bb6c41bbc2db756cd3",
             "type": "release",
             "version": "0.4.3+build.133"
         },
@@ -4566,6 +5091,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4575,7 +5103,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "4149d8d88cddb552b6b3096ebaef7fae6aaa0ff7716489a5809a20c358510c82",
+            "sha256": "e4abfda440eda93a61dbd12608ed1a2e8718b6a691ff5463a9794678ececfa53",
             "type": "release",
             "version": "0.4.2+build.132"
         },
@@ -4592,6 +5120,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4601,7 +5132,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "c9e116ebbe1116d38ed50229866c29d65ae8b8be355be19bb3d7c66143fa26b4",
+            "sha256": "d3c195ab33288590e7738b48db77f70fa6e0c2e5ec30dd421cb72c6753e6f8bd",
             "type": "release",
             "version": "0.4.2+build.131"
         },
@@ -4618,6 +5149,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4627,7 +5161,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "3db8cf4b17571ee1d68496e2a6d182717faff89f440c4a82220ef386d4f8abeb",
+            "sha256": "3afe4d6140c644d6ff2f726400362ea1d8296740a4d98421e494f71f533c60f9",
             "type": "release",
             "version": "0.4.2+build.130"
         },
@@ -4644,6 +5178,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4653,7 +5190,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "f7a043b8cf7ebb1b09128136c83bff399f8447a69db24511eaa6889508d92257",
+            "sha256": "a18688a95dd8bc1d17ae34a5508bd8e40df3b55b9c1a1e21b3877f0cbe2099a8",
             "type": "release",
             "version": "0.4.1+build.129"
         },
@@ -4670,6 +5207,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4679,7 +5219,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "c5ac105b601dafdf87699cc4a7cc3b5078fbaff753127f1d2d87d919322742c1",
+            "sha256": "eb6d7fd8b8edaabce3f748364d2ed78668b949d3ff57be09907ec3e7421e6f48",
             "type": "release",
             "version": "0.4.1+build.128"
         },
@@ -4696,6 +5236,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4705,7 +5248,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "56531489b0f34e0b000362fece078acb8bbbad275fa741a91a115c4cb0c17281",
+            "sha256": "3a84984ae504cb14ae30279f06801f4755bacf9c7d1153cfba2b0d5e39233dc4",
             "type": "release",
             "version": "0.4.1+build.127"
         },
@@ -4722,6 +5265,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4731,7 +5277,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "c4a1a3ff49d630eb03211fb1434fb3db818f55e9cc6306235e02e48283114750",
+            "sha256": "da3c653606cdcfde1366f42780b086cac3c5b721e67849f593fbd5b1c951451c",
             "type": "release",
             "version": "0.4.1+build.126"
         },
@@ -4748,6 +5294,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4757,7 +5306,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "cf19375dedfd98e253f66bb0f6d4c2f0fcd6c31111b2129086c82e75c9348d65",
+            "sha256": "a8b9e4e33d67549097fbfc867b8d43b9d9f41d4e02df57f76f26b5709d12b677",
             "type": "release",
             "version": "0.4.1+build.125"
         },
@@ -4774,6 +5323,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4783,7 +5335,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "2281986f2e5bcb1c1a5de2c8b46354cc2aab6e4caf2f0f197ba458bae9ce9328",
+            "sha256": "755f87e12112e90257f980db89d4f4c1ab90b716eb2e0801cadcd39398e5e5da",
             "type": "release",
             "version": "0.4.1+build.124"
         },
@@ -4800,6 +5352,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4809,7 +5364,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "9167b24965ec3d3d9ca9630e186dd02e3398f49dde6e2eb9be90701407a98848",
+            "sha256": "676fe46d847bd75ba127c1b5537a6bc5989933b0d913d434f5220ed14f2f543e",
             "type": "release",
             "version": "0.4.1+build.123"
         },
@@ -4826,6 +5381,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4835,7 +5393,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "38ec788475ee603d0da1eff83256c48af9d8c136955bb62e2288a5463c589205",
+            "sha256": "eba30a13a6a9cf194863710e6b31d1811eb223f64db865474fa9789ea6de2ef5",
             "type": "release",
             "version": "0.4.1+build.122"
         },
@@ -4852,6 +5410,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4861,7 +5422,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a48ef95e8033fcca8bd025588ff99a5b47a2271bf30e64b84eb4d5154b37ea31",
+            "sha256": "7ea7674310641ccc9934ed8cfd1a9d7ba4473541880da02d36017c19b1c1e9c9",
             "type": "release",
             "version": "0.4.0+build.121"
         },
@@ -4878,6 +5439,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4887,7 +5451,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "fca0dee8e8245e30f9ad821df98d004689339d13c8a490f746d4dd8495b0127d",
+            "sha256": "a3e631620c7de05e009b782e7df7b2a4aeae78ae1ce93b6d0754f4b640df9475",
             "type": "release",
             "version": "0.4.0+build.120"
         },
@@ -4904,6 +5468,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4913,7 +5480,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "bcc0236162aea668ccbda3b062c57a4ccd7aa5324dffe24d68ddd614091fa6d7",
+            "sha256": "6d1ec788f641bacbd68780f203460b9790b9b0a6b4a7eca82a80a20b8d74f3f8",
             "type": "release",
             "version": "0.4.0+build.119"
         },
@@ -4930,6 +5497,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4939,7 +5509,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "f2656445960a233359142232b726d240375499e326cdde84a2d7aaac220717a2",
+            "sha256": "a60a0d3742cf4b62912df0f0587f055ccfb619cc5efce9695a182dc32459c8ac",
             "type": "release",
             "version": "0.4.0+build.118"
         },
@@ -4956,6 +5526,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4965,7 +5538,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "515dd5a7c675954bee7c77c6f4e78dc16ce7484b4bcf3e50e7600b07b9323a3c",
+            "sha256": "40a7bb2575a44760866daba170a31b38a91bd6c6b14002de13abe5a9b1b993a4",
             "type": "release",
             "version": "0.4.0+build.117"
         },
@@ -4982,6 +5555,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -4991,7 +5567,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "144161c44a37fa7f0ecf33fe07500ee5f48d5957f2b894e77a546f18b2208714",
+            "sha256": "95cc37d09860436475869f04aff9a7927cf1af2c93823ce45505a5417ce1cb46",
             "type": "release",
             "version": "0.4.0+build.116"
         },
@@ -5008,6 +5584,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5017,7 +5596,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "b14d6905d6dead7df5dbcdc9e2473750167ddedca2134248d1f7add6753d5b8f",
+            "sha256": "c3ac434dfc3cd1c3d9d86970a4e718c6aa24fca46bda19f3cf0656e627c9fc00",
             "type": "release",
             "version": "0.4.0+build.115"
         },
@@ -5034,6 +5613,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5043,7 +5625,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "46885187e2f1b7d4e2b0d187e424690b7bc1381aca908489960e24ca2e1c96d1",
+            "sha256": "cf9e8c099556da085921e9c8634b9603887d1466019232a8dccff4b538440df2",
             "type": "release",
             "version": "0.4.0+build.114"
         },
@@ -5060,6 +5642,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5069,7 +5654,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "512f341e893a64fc806c775db8aa4a92d5a7de8b64a9950fc3822fcf164e9212",
+            "sha256": "fb8ec2e0ce6470019b884a8f0231dac6c406cb7daf0d184a9ca2b71f051c6272",
             "type": "release",
             "version": "0.4.0+build.113"
         },
@@ -5086,6 +5671,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5095,7 +5683,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "43960b8ff05b69433c3b8abe2e0520450268be53da6d3cb5bbee4579d8d7862c",
+            "sha256": "586da8c27748220b49dace8a319dceb69c2edca899e928b22c1661def82b4d61",
             "type": "release",
             "version": "0.4.0+build.112"
         },
@@ -5112,6 +5700,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5121,7 +5712,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "77e028c87a699f70ed9e0415c8ab99e6aba3582a68aac383daa5b7eabb0a9c90",
+            "sha256": "790e9a0de13a41b766be88266760ef178d48f5167170e38cf9693efff762bf10",
             "type": "release",
             "version": "0.3.7.111"
         },
@@ -5138,6 +5729,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5147,7 +5741,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "5d7ac6e0f74d3f4abda281d358d0d9ea8062880d309496ccafd7037e97c4ae19",
+            "sha256": "07d246f9c76554117658ff67318cd0965dd71d92c2d53bf64f530b50727df047",
             "type": "release",
             "version": "0.3.7.110"
         },
@@ -5164,6 +5758,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5173,7 +5770,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "033c57a42ea4cbb04eab2eac8794df3d637167586ac569e6e8aa16309ef97461",
+            "sha256": "bc96c3829ab89a8aa8208c4d48bb6e1bbb2bf7538d0b5e9cf1722bd824f556e6",
             "type": "release",
             "version": "0.3.7.109"
         },
@@ -5190,6 +5787,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5199,7 +5799,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "ff4df9b44eb30cd505900d9e5b065d24c9331177f8854b3dacc9b261230002f2",
+            "sha256": "31579a9107813063007cfc8cda184a7ba62b6cd6fa0758c4edf6bb6ff9249797",
             "type": "release",
             "version": "0.3.7.108"
         },
@@ -5216,6 +5816,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5225,7 +5828,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "629b67c3055c4b810378e397bfd2c0671b4006e196907ebc132dd3b6cee33723",
+            "sha256": "43409b46ee3b2c9e68976c031d5f48333da835319dfe0dbfbb49f8b7aa295436",
             "type": "release",
             "version": "0.3.6.107"
         },
@@ -5242,6 +5845,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5251,7 +5857,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "ee0f676a513de141487008567ebd251056827f863167ca7dcb3742015513ea89",
+            "sha256": "55bc617110298edb5d8231026f35e64e585973df06188d913e9c19a981b8b0e9",
             "type": "release",
             "version": "0.3.5.106"
         },
@@ -5268,6 +5874,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5277,7 +5886,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "9c3ceda6c6c5822cee3213068580808e0396715f4d83be5aa4f65c11448bf39a",
+            "sha256": "daa7b976b9dc0db673d2fbfeb367cac85408dbfdae3b35420835ae611c4edbb7",
             "type": "release",
             "version": "0.3.4.105"
         },
@@ -5294,6 +5903,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5303,7 +5915,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "3eebc403595c7a6e53847ebf60cdd23c89b61285b960999d667ac0b965f0675a",
+            "sha256": "cc56fc6c07c7dd59e5128c118b27ba485548ce512a6b71924dcf8d2f42335cd6",
             "type": "release",
             "version": "0.3.4.104"
         },
@@ -5320,6 +5932,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5329,7 +5944,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "609ba1799e12e4a121f23f046ca3aeb46c371ccbb3e014589096503a48bb2114",
+            "sha256": "56736bba5f80837e7e6622af2909071e8a0d8989fa5360c35a18cb361ad92f01",
             "type": "release",
             "version": "0.3.4.103"
         },
@@ -5346,6 +5961,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5355,7 +5973,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "e3aea80ae03fe486d6e4b3c047c37b70d7fc3d1a2feebd739b4540db00a93534",
+            "sha256": "807b8510b3426c8f5dad315568387571e353254ceb575e3f1c62f8a1688f9db6",
             "type": "release",
             "version": "0.3.3.102"
         },
@@ -5372,6 +5990,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5381,7 +6002,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a83b97dd08f2b1b368c068be655d08bb367b619ad3b48afa688b27bd1beb0f93",
+            "sha256": "736eb74c37070912aa52584760313b478355562f00586357a5228e0ca62fd7cc",
             "type": "release",
             "version": "0.3.3.101"
         },
@@ -5398,6 +6019,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5407,7 +6031,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "4655328b3c75e7aecf386956a9a9df35a3e9278bd573be1269d5808e6ea771ba",
+            "sha256": "ef000701b8c0bce765737d92982a0b1285b649486449f6d8341a6d3c0367f7eb",
             "type": "release",
             "version": "0.3.3.100"
         },
@@ -5424,6 +6048,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5433,7 +6060,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "14593a4bfba2ac78231b8f0cd8b8c5996339523286056eb7b39a04041be24fa6",
+            "sha256": "8709bdefca21b2872c1180d19a3db4677ef674f6fb5674b77ac178f7cc22f648",
             "type": "release",
             "version": "0.3.3.99"
         },
@@ -5450,6 +6077,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5459,7 +6089,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "11f150a89fa24694f54b5cacd1cc34aa7010bb1aa99b2667aacb69b2d0bfbd43",
+            "sha256": "1d82f241e8ac431e033a1d4e26203a5fbcbddf456ad503061bbcf50a86f7cc33",
             "type": "release",
             "version": "0.3.3.98"
         },
@@ -5476,6 +6106,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5485,7 +6118,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "b99067d921e66de47c863b5c7509461dfdcc0d17919a556e0177cff227fdb52d",
+            "sha256": "a0752729f8b536a20c71b24163e7e9b77cc1f242ab634049682bb1a2a2d5eea7",
             "type": "release",
             "version": "0.3.3.97"
         },
@@ -5502,6 +6135,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5511,7 +6147,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "66d9c06876e612922c2bb0d684be0a389822ea21e617da79686420a3de6c7cea",
+            "sha256": "2053fba6c70b77eea4843347f16c5de5158871c62d78c112491414521e0b27fa",
             "type": "release",
             "version": "0.3.2.96"
         },
@@ -5528,6 +6164,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5537,7 +6176,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "f87bc369b68a56533e919df2874492e9cd85f1e36ff02b8830ea3e984edf1d7c",
+            "sha256": "02ddba9a4ebe1fcb6574a392f94380866f5538ac97c59010fa170dd66383f2ab",
             "type": "release",
             "version": "0.3.2.95"
         },
@@ -5554,6 +6193,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5563,7 +6205,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "1246fad8e319f3d93da3baf9269400d48d6604485b815dbfe787bdf8d7c486c9",
+            "sha256": "bc5eb5dd88483a6bb93c2e30f5c0ed983a40d86673e344f2ca2563fb72926dd8",
             "type": "release",
             "version": "0.3.2.94"
         },
@@ -5580,6 +6222,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5589,7 +6234,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "fc5587429f52b7e24c089e76ba567afcea073f069e17a455ddc46ff7b0121b20",
+            "sha256": "a69ba854db6a4522b43880e4130b3a4cb7c261256f8dff8513979b417380e4ed",
             "type": "release",
             "version": "0.3.2.93"
         },
@@ -5606,6 +6251,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5615,7 +6263,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "31eba32355046426f268e3ec7ec8acc91e959deb911c6bd28a198702a7730b75",
+            "sha256": "8066c33ea012ac9ff2de79e669299912b6212f5efe9f01376f29b41aa462d6be",
             "type": "release",
             "version": "0.3.2.92"
         },
@@ -5632,6 +6280,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5641,7 +6292,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "8117124fc0c5b7df3b44b7aaf05d6d7c385fd759b5b1b9cf0ef91bba49babeef",
+            "sha256": "8bfe08ab6d0155fa3a5a29624eb666b51a384b8b4c86747de7518615542363d9",
             "type": "release",
             "version": "0.3.2.91"
         },
@@ -5658,6 +6309,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5667,7 +6321,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "7fa39c070bc7cdb0499a0a61b3612f8b82811f513e895d426049dd88660582a6",
+            "sha256": "a8546e949293bae7490a04f991e5d937dba051b41e4cac147724102ae2d14d5b",
             "type": "release",
             "version": "0.3.2.90"
         },
@@ -5684,6 +6338,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5693,7 +6350,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "aa430cca83878caa8c11e66d3ec90f3c9c1ce5f618d2a01092688fa6a6302df2",
+            "sha256": "a97f5686f741e3d42536fefb953a4d777c7c6096003b61634d6dc85c5a434f9f",
             "type": "release",
             "version": "0.3.2.87"
         },
@@ -5710,6 +6367,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5719,7 +6379,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "32f65c52d9ac10790ed9dee40d9a9b4affb1cf3affd635eda633f449e862ec2a",
+            "sha256": "b988e1cdf57c1b7d9b5709dd8498264a5f4e742ae59fe118623985151f1a60b2",
             "type": "release",
             "version": "0.3.2.86"
         },
@@ -5736,6 +6396,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5745,7 +6408,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "7432bdc5eaf7fa50854a3b7f84e0a1d027e423953c85a78f83daceed9ec3830e",
+            "sha256": "3f8fa5bf9b7eb25e5b6941625e6d41a13b1340ac05842524b06fe5c298988ed5",
             "type": "release",
             "version": "0.3.1.85"
         },
@@ -5762,6 +6425,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5771,7 +6437,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "88070c5aa7f316f4226f5a6020b3714f41f113b221d230b4ef1c66d3703ad561",
+            "sha256": "f37f8a9b303241439cf934961ce77212cbbe14d704dafdba252c229521ba38ff",
             "type": "release",
             "version": "0.3.1.84"
         },
@@ -5788,6 +6454,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5797,7 +6466,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "346485bb6593e1b4e6f80cedbb01d6874b46b662fbdd7849cb25db65044f8b23",
+            "sha256": "afd155bb258fad7a0a73b31b7f110706ee908e6b81afc8db1853fe7724995943",
             "type": "release",
             "version": "0.3.1.82"
         },
@@ -5814,6 +6483,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5823,7 +6495,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "17a1aaa7126907d019f412105a365695f659865db075c9dbdf11536f4b7e535e",
+            "sha256": "bc8365f74f9da4503db7b6acafbfe57142c9de4f1584a2d29861763eec531f08",
             "type": "release",
             "version": "0.3.1.81"
         },
@@ -5840,6 +6512,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5849,7 +6524,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "79b2f15d630f02bd49c94aae9ba1e344844ebfeffe9fcdedd9908e30d1097356",
+            "sha256": "c2b4af344868bb699ad8d7bf89de57de7397618f57836cef7cc8332861c1b25e",
             "type": "release",
             "version": "0.3.1.80"
         },
@@ -5866,6 +6541,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5875,7 +6553,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "01959c4e42d39b02453b726674ffeabc96a6c2185c7ee0fe6ccdb2043a36972c",
+            "sha256": "391cacf7775dd35750a2dfaa9a7cea2f05b2cfb6783a7b508954ff65f56c730f",
             "type": "release",
             "version": "0.3.0.77"
         },
@@ -5892,6 +6570,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5901,7 +6582,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "7fb8c2090cf429bc14c8b3b70f16f06d0df1d31922678d2a3bf91d20cf29b3e0",
+            "sha256": "a58e71c6d3ed36c797246994d7054898173ea5c653b850726091b2bae9a6c3f9",
             "type": "release",
             "version": "0.3.0.76"
         },
@@ -5918,6 +6599,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5927,7 +6611,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "11857bd61225daf532bac32910e4280c810da3b0cd8a3415c4fffa79f93a2b3f",
+            "sha256": "68bf176697068217c6eac523f665a03892175941b400ef26f0bb51ddeaa44a9a",
             "type": "release",
             "version": "0.3.0.75"
         },
@@ -5944,6 +6628,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5953,7 +6640,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "a569ccb8944f6722b4df2d811dacee4b38b4fdb74d1902a124ac353a1aa4f4d2",
+            "sha256": "d69e569d7b26fed8ea3a8df93482eba39b921059a3efd127e9770af8508b8174",
             "type": "release",
             "version": "0.3.0.74"
         },
@@ -5970,6 +6657,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -5979,7 +6669,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "241cda484b0ac88310da9f0d826ce6385ca61aaf0830f181cdf630ec62040f66",
+            "sha256": "ca4de2d0687d83c8da3a38730631c9fbd971333a95808f2dad8aae6578bcf576",
             "type": "release",
             "version": "0.3.0.73"
         },
@@ -5996,6 +6686,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6005,7 +6698,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "5450be15a2558a05a2c426ad09bc8334386310a59d1dd0b3a3d4ccc9ffaa890f",
+            "sha256": "8efc883f839a5b4b469640aa46dc4eda38709c696eb3d161d98b1fd8009a471d",
             "type": "release",
             "version": "0.3.0.72"
         },
@@ -6022,6 +6715,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6031,7 +6727,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "e5c705799821a0dbdc812aaa2783049a9b3dc4bbfd8b834ae55bad927200032b",
+            "sha256": "a9c15fd73eb905f821f9761dcb04e966afe32f5bb76f260a7abc1d8d94d65d6f",
             "type": "release",
             "version": "0.2.0.71"
         },
@@ -6048,6 +6744,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6057,7 +6756,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "bebf8b77d12d06cb1c161d7f70f684e6f0202575763d1961a0f0af9e72287cfc",
+            "sha256": "c8b01a44a143e7c6950ef078d01b2a8b4a3846ca3a88601cbf636b93e652d186",
             "type": "release",
             "version": "0.2.0.70"
         },
@@ -6074,6 +6773,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6083,7 +6785,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "49a56c3a89aa11aaa4babe8a8bc49a42bc06907e9ec0d7664abd917890944a3a",
+            "sha256": "96af8e6d877ddfb17b7b101a6d03296ba8240418df9d2cd3aab89d609765b069",
             "type": "release",
             "version": "0.2.0.69"
         },
@@ -6100,6 +6802,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6109,7 +6814,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "1a2bb4e1c5477fc715aaba3a023bfee9ae9089eb7fe7a6ba41f64ca7b640b50e",
+            "sha256": "76637ea9772c1c8378ea1e55045a2cb26ae6c18c813ee8fff0e465b6ef6f819b",
             "type": "release",
             "version": "0.2.0.68"
         },
@@ -6126,6 +6831,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6135,7 +6843,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "1de683dc394fa7055b017ed3c929fe23093257ab2174e00665015bfb58589027",
+            "sha256": "e00c0b6fffc15fba74a54886e2b48028be35fb9eb9881a1d2f15ec9c47e2c26e",
             "type": "release",
             "version": "0.2.0.67"
         },
@@ -6152,6 +6860,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6161,7 +6872,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "d969387891e68ee106e8fdfe3de0699d1dc18e39648f115faa545e7fed219982",
+            "sha256": "c0c9e67eb71dc72ffce3060c51141123c46b5006b25dc8d9be49d15b5213be71",
             "type": "release",
             "version": "0.2.0.66"
         },
@@ -6178,6 +6889,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6187,7 +6901,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "e3890e0c1fab72fe420496d73335cad3568eb65cc199999c5cb774a2dd183b57",
+            "sha256": "09208fb64c6af09c5ae4c54b05b80401b9a3e61f82a405778186a9af8b3a6d49",
             "type": "release",
             "version": "0.2.0.65"
         },
@@ -6204,6 +6918,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6213,7 +6930,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "eaee610b32bac755d98e94a22f1e9271b57edfd8b58ecf86e9d4eb7b2b77ef3d",
+            "sha256": "8c86627a36ebc0299e6366d08ac36ebe51a83987aad73ad24fe341483495057e",
             "type": "release",
             "version": "0.2.0.64"
         },
@@ -6230,6 +6947,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6239,7 +6959,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "7c189b1864f78129ced7efb63371e390adaa343cc86177a92d759a1eb8dbeb60",
+            "sha256": "0a5120a48091b883137babccb13ab4af676c79f00b22404e8fc262ebbdce9a54",
             "type": "release",
             "version": "0.2.0.63"
         },
@@ -6256,6 +6976,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6265,7 +6988,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "854e7fe5d52abd871de40c2bbe2667ebc5874d63fb0d68935c8500b7f097371b",
+            "sha256": "2dc8959cb960c99fad1d4cad79215f69178880233b554f580cdc4c12f173d3b8",
             "type": "release",
             "version": "0.2.0.62"
         },
@@ -6282,6 +7005,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6291,7 +7017,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "c4d713617c1e53d467e3e8cc01a33b6d0201b3b80592e90ff79e743baee2ca42",
+            "sha256": "8173b67d2e8c014124b6bd2db27908f5ebc20b3a390963c776638b9926e18573",
             "type": "release",
             "version": "0.2.0.61"
         },
@@ -6308,6 +7034,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6317,7 +7046,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "b9cf55e28801c6bfb7913ccb45e1247b8b9f78b13e2e4fd0b4885c9b71a2a720",
+            "sha256": "23dcb2816b813b9df2eea409d1be6c0741f3158334908e30a173b572646d7798",
             "type": "release",
             "version": "0.2.0.60"
         },
@@ -6334,6 +7063,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6343,7 +7075,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "7abea5d6416784671c98d0dc45ae1dde7ece22236c88169bfef3bda33f732b5a",
+            "sha256": "94e724c9f22c243f16b77eabb475505a6319138749e7903cf8ad3af08c05560e",
             "type": "release",
             "version": "0.2.0.59"
         },
@@ -6360,6 +7092,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6369,7 +7104,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "c92bbade40615cb1a71af4c8ef72c73567ce8087c95ccdb758424715f9b3ef3d",
+            "sha256": "b8091a68dddd9cc7117ed37fca7238f01266c453003d117d9dabb31fba907f87",
             "type": "release",
             "version": "0.2.0.58"
         },
@@ -6386,6 +7121,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6395,7 +7133,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "6d82ea951d5069c18aba53d1e63f3e9cf320227573b716a59cc8da0273be0e87",
+            "sha256": "de7b22a2cedd328c6f23275f4dfd0a21634ff6c74ff6c864064d9026f4af76ed",
             "type": "release",
             "version": "0.2.0.57"
         },
@@ -6412,6 +7150,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6421,7 +7162,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "9f2d90736d996f2d1259029f6f6ed5fc3c86a826bfbf5b28f219c4924b2081da",
+            "sha256": "beae19a37841dde85afdcf1d8c8600c9a5115f4b5d3e6ee5ec9bf0482d874cb2",
             "type": "release",
             "version": "0.2.0.56"
         },
@@ -6438,6 +7179,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6447,7 +7191,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "c1342efd538af70bc80e1dc0deee88f133522effe6fedbfb9853427a0deb8c75",
+            "sha256": "0ad56f477cbfd733bd4166fcc441bc90a2eb22367f6a1af6db2d9b112a2a4e1b",
             "type": "release",
             "version": "0.2.0.55"
         },
@@ -6464,6 +7208,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6473,7 +7220,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "396dcc7c5e743853583b41a3493181141eda344318f0b2e46169bedf3ebac704",
+            "sha256": "30c5714d8235ce0c549581ba9dbd4ac2d0186eb6ac5fdda252c4c6b10a65c516",
             "type": "release",
             "version": "0.2.0.54"
         },
@@ -6490,6 +7237,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6499,7 +7249,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "57c3167a9bcce81df789a16172375d7363baa9c1435305eac458eaa639f3b2ab",
+            "sha256": "ca74a615201c482d9b389d92060bf573cb8527b188a96996cfa489361ce385ad",
             "type": "release",
             "version": "0.2.0.53"
         },
@@ -6516,6 +7266,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6525,7 +7278,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "16aeeb1fb5ffe7d44305896da5c5b637d391933ae2a156972fcd0bbc0a992b55",
+            "sha256": "e31b58e10d5eb14fd0ca13ef727ace07036d7fb7b4c2f6b7609b0ebf2386689b",
             "type": "release",
             "version": "0.1.0.52"
         },
@@ -6542,6 +7295,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6551,7 +7307,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "f2bb465c617f30d0d2d7b108536e77e4d4dd576029ed83143a4dfc3555806c8d",
+            "sha256": "3559b5b73a97233900d7559b33e310010fbc8c0619c409b301ce27838f6cecd8",
             "type": "release",
             "version": "0.1.0.51"
         },
@@ -6568,6 +7324,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6577,7 +7336,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "cffa0d68181735b80c8e6e868675699ad64198b73387101bb743c1416e65be09",
+            "sha256": "64ceff38ff5011dcc94983705d8524f6c6998bb1ca3954516d74b82b10bbcbf3",
             "type": "release",
             "version": "0.1.0.50"
         },
@@ -6594,6 +7353,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6603,7 +7365,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "e36797487f83b521820b7032dd71429a73b60b333f6380ccaddac5c184a2774a",
+            "sha256": "283465ceacd0423af890a61d5c83d8b121554adf9c0b74b90d274b79902a9a79",
             "type": "release",
             "version": "0.1.0.49"
         },
@@ -6620,6 +7382,9 @@
                 },
                 {
                     "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -6629,7 +7394,7 @@
                     "uid": "net.fabricmc.intermediary"
                 }
             ],
-            "sha256": "8117abfad1ec8f0ca92ed361d6cc962018e531dd3dc202f18cf5da3f0f8a9bf3",
+            "sha256": "fe5413dccc52782497254c891fe586974a0bbbf572be1eb98581ca92b47e0c0c",
             "type": "release",
             "version": "0.1.0.48"
         }

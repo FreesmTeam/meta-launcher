@@ -13,7 +13,7 @@
         },
         {
             "name": "Cleanroom",
-            "sha256": "1fe76bfb01c2dcb7fe1e0cbf480978bec42e84122ad58d8b1dd1bf008758939e",
+            "sha256": "063435f91c0cd96e2549817413c7e3c9dbc932cc775bca0867c796edfb6923f5",
             "uid": "com.cleanroommc.cleanroom"
         },
         {
@@ -23,7 +23,7 @@
         },
         {
             "name": "LiteLoader",
-            "sha256": "a3a423b3e1931aaaf625be9ad478ace49d5f1a4a8ff6214bc35a8fbfd490ba57",
+            "sha256": "221d30c18fc3bdf01a856682ee3a8a19e6afbcbeea4abd9fe97b7d40509b9999",
             "uid": "com.mumfrey.liteloader"
         },
         {
@@ -38,7 +38,7 @@
         },
         {
             "name": "Fabric Loader",
-            "sha256": "b9e1af28d1575d6fa954a86648cf385ad40f5df0e0a1d2ec3eb74cfe8beb11f8",
+            "sha256": "6ead80cb90c7d6616a57e987aca834ffd843ea403862084ad93feface7620d72",
             "uid": "net.fabricmc.fabric-loader"
         },
         {
@@ -58,17 +58,17 @@
         },
         {
             "name": "Forge",
-            "sha256": "3ced7884a85f0e3b5bd09d32dc6d2867c302cb7abf3513e2dfb5897273678d46",
+            "sha256": "179afbb710da8e2818e395247c6540d637c76505439710ea49e07f2d12c42f39",
             "uid": "net.minecraftforge"
         },
         {
             "name": "NeoForge",
-            "sha256": "1b9754d9643954d46386d5b96b257c9e4bef5bb4adb21dedbc598463d37bfcc2",
+            "sha256": "443386663bc49a8a212eaffcb98f122caace08dccfb9365918c066b1ad41c3a8",
             "uid": "net.neoforged"
         },
         {
             "name": "LWJGL 2",
-            "sha256": "5365ddd1b64430e79ca76283b94e78b474eab244f94915f7e009eef9a8d80c7d",
+            "sha256": "e11d59efcad1002a26eaf9b324bc3a6cd2c023057a05629647b6eebac77c2ba4",
             "uid": "org.lwjgl"
         },
         {
@@ -78,7 +78,7 @@
         },
         {
             "name": "Quilt Loader",
-            "sha256": "cb63bb188fa2f8320d77b0d5ee6d27006172da990626f3165388d1208a4db173",
+            "sha256": "9a91c35cda98a53c248cd0250f0780fc9ff01ea96ed9caaea8271913251de503",
             "uid": "org.quiltmc.quilt-loader"
         },
         {

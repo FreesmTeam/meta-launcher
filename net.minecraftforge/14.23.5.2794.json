@@ -11,6 +11,9 @@
         },
         {
             "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+            "uid": "com.cleanroommc.cleanroom"
         }
     ],
     "formatVersion": 1,

@@ -13,6 +13,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -23,7 +26,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "f91cdced3ee7da7d13aba7691d0c4f2b7e8f5c48db748dc620349894b94f6ca5",
+            "sha256": "0469f5ad265a656bc07dc7540cad6bfd09069fd7cca786cf2a46e0a5c34289f4",
             "type": "snapshot",
             "version": "1.12.2-SNAPSHOT"
         },
@@ -37,6 +40,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -47,7 +53,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "47c54d050f75c95beaabc5a5536cebc103097eccd6df2d626e2fc799241e830f",
+            "sha256": "677125a1c6f139865b5e83724dcafad0dc7052583cedb9d48ec9cfee63705fbf",
             "type": "snapshot",
             "version": "1.12.1-SNAPSHOT"
         },
@@ -61,6 +67,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -71,7 +80,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "f41cd4a6166b600acb19aea76621a00d6a3cf6136269d18215b3d1839194492b",
+            "sha256": "0e4d7b6cf2334ac79a1ae779f73c6ee75321f3c94bc66b584b0fb7eb2b3a7cff",
             "type": "snapshot",
             "version": "1.12-SNAPSHOT"
         },
@@ -85,6 +94,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -95,7 +107,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "0caa7ed75d6bbef5d9293ae236256861a126c2aff90e9569dab5a36ac624231f",
+            "sha256": "1820fcaf87d02dffaf5fb4a3b44ee9a8692dec9f7691e7cc4f4b1f2ada7c1a95",
             "type": "snapshot",
             "version": "1.11.2-SNAPSHOT"
         },
@@ -109,6 +121,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -119,7 +134,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "c944310d7593b076a3817aca43e0b5d5cc47a11869ddf0f90eb49ed366c6ccbc",
+            "sha256": "941126ab3591ae404902100e18d609814cc8264a4e1a53a1ac58dc44a6306140",
             "type": "snapshot",
             "version": "1.11-SNAPSHOT"
         },
@@ -133,6 +148,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -143,7 +161,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "86773cf55f65bbc3770fec9b25b226a14d2e740d5c12b3ca9bf09daabd6c9fa4",
+            "sha256": "8e1b5ead0a36f36d67a1da488d704e3d6a889b7c620b8a5324f87310ed091207",
             "type": "snapshot",
             "version": "1.10.2-SNAPSHOT"
         },
@@ -157,6 +175,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": true,
@@ -167,7 +188,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "d364c53ef9301f9cd57b3dc31cfacb7eada9455bad6dc206b1643d6b2eb67c81",
+            "sha256": "50389bdba689afc384952b65226282fd81b1e643854f13cb0abe1b3e5b80e79c",
             "type": "release",
             "version": "1.10.2"
         },
@@ -181,6 +202,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": true,
@@ -191,7 +215,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "e65853282e953084dc2f0acbb7f96e224a6f8737918826973353544aa79b47dc",
+            "sha256": "4e2518312844cf7fb535a4174b60bd5ae85e07afe8b7ee907699fd3d37b37095",
             "type": "release",
             "version": "1.9.4"
         },
@@ -205,6 +229,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -215,7 +242,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "5f503d709a261383633ad5c1379d889c394bea09bd1ac4464d010b658e7642c1",
+            "sha256": "4831b8f4f6fc4da6a6bf1272f17014ed6bd2562c49eb1886a4b4a05ed4f1c722",
             "type": "snapshot",
             "version": "1.10-SNAPSHOT"
         },
@@ -229,6 +256,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -239,7 +269,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "e958672d2549cd2596abf811b352e332b351ce048aea0f733f222d50a4c0e5bc",
+            "sha256": "a478c04371a9693c9e60fb23586ee1870112615ad0c0cafec785b898a9f18cbf",
             "type": "snapshot",
             "version": "1.9.4-SNAPSHOT"
         },
@@ -253,6 +283,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -263,7 +296,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "830cf8ababe55d2bac8ae2f3bb541cea64911350ce06817eaf76708a4032154e",
+            "sha256": "4fc5a25646b3096eff8d5a957cb10f5259aa4619e3fc8f817fbb5087167d3c8c",
             "type": "snapshot",
             "version": "1.9-SNAPSHOT"
         },
@@ -277,6 +310,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": true,
@@ -287,7 +323,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "abee913f7bf2bb2bf2ac3fb8b4da4a92c3f2e8557f8feb722b42125bc7e49281",
+            "sha256": "7160ec540b784a7c4e3dec67bcf5dead0218136567f0860e5c16771203c0cc77",
             "type": "release",
             "version": "1.8"
         },
@@ -301,6 +337,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -311,7 +350,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "e66f4aa0f506374b75651bab45bd1b58b43dc130e68f9097b992132ce4fb66bb",
+            "sha256": "1de54aa4ca554133805a75bf09fbc5b9509945aa98c56fe247d9b0bf5ac507a3",
             "type": "snapshot",
             "version": "1.8.9-SNAPSHOT"
         },
@@ -325,6 +364,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": true,
@@ -335,7 +377,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "808844bb695139604e049c4db088417c46bae1bb9caf7af051a150c970272d52",
+            "sha256": "a4d6315f1c07ac27834232a6ebe73dddc96bc14b801003f5ce07d60e9b58de2c",
             "type": "release",
             "version": "1.7.10_04"
         },
@@ -349,6 +391,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -359,7 +404,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "785049d1b5e92a27fe38adc8637e969d12ec4d343b56566be188ccfd67cfd22e",
+            "sha256": "eeb88bca1465e0ccb33d08fe3da1d65c94cecbb42ef47d8aecf096b3839d85d1",
             "type": "release",
             "version": "1.7.10_03"
         },
@@ -373,6 +418,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -383,7 +431,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "a1a0cfcedaad5c347ff111bd3a680da47c3c244eeb4a4e642aaec6cc8decbb55",
+            "sha256": "23cd4662de4e65752d58233b72b6cc959bfe9e43a0cbc742512ac75fb7db63d9",
             "type": "release",
             "version": "1.7.10_02"
         },
@@ -397,6 +445,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": true,
@@ -407,7 +458,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "a76017bef558e700c49c0b000111a871868abf5e56990dc52a6e4243172eba1b",
+            "sha256": "93c8595e2d038be25900cfffbece459a92c94d118aa6418b566a7eb39e491205",
             "type": "release",
             "version": "1.7.2_05"
         },
@@ -421,6 +472,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -431,7 +485,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "6d29c7d43ae9bd46b4fc63e1da470dad1297a1c7c0cb59fa9c36319fccdee562",
+            "sha256": "ce68fd39715bb0501d1d8eb6713d1ee021961c44acd8d377caba42f79b50c5da",
             "type": "release",
             "version": "1.7.10_01"
         },
@@ -445,6 +499,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -455,7 +512,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "7d7708d20325dfed65bc7e8158276b01f067413a6ddb68691bba41a6dfabb202",
+            "sha256": "46471f430c61858432f5c29c909f4e153709604691af59bfa9c2a5cb32eaa137",
             "type": "release",
             "version": "1.7.10_00"
         },
@@ -469,6 +526,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -479,7 +539,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "b3973c48803b7f07f97fa3cfbd285463891bd621cad09df9368c93954a07574b",
+            "sha256": "eea242808bf30e0f8e628ae4061650b5a3b37f0415298195345be81c7b75ad91",
             "type": "release",
             "version": "1.7.2_04"
         },
@@ -493,6 +553,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -503,7 +566,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "90f8939b0b3e737e76deab0d7aa49a7c83b74b4d54e64c4161951cdfc747e023",
+            "sha256": "8d76682e69f31d8a8924e782cc02b1cbd9755c1d4414e7a3bb77572e8a9d30c3",
             "type": "release",
             "version": "1.7.2_03"
         },
@@ -517,6 +580,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -527,7 +593,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "213471dff0de670af943306a679bb0df2c4324fd655e80dfa90c720a199c8410",
+            "sha256": "b35cb57fcf66a170dd6f1f3f526c66b504f38d2983c86da12d7266bf6d53d6b6",
             "type": "release",
             "version": "1.7.2_02"
         },
@@ -541,6 +607,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": true,
@@ -551,7 +620,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "4dbdfaa3c7547022d7c56640156cd28e70179e941f24f8a682b3eb924bc7f1e8",
+            "sha256": "317ee648b4135ca4dccd3b1dd66c6ec21c323a4432fac173403c0050c9506a16",
             "type": "release",
             "version": "1.6.4_01"
         },
@@ -565,6 +634,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -575,7 +647,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "e7b8d52dc2a1acf744c2874d9cb27aaf1270cab5ad4adbc62674da63d7c2f537",
+            "sha256": "de040f2657c6530db5d8a9c6104aff26f62decfdba00069c699ba4a704c7e15e",
             "type": "release",
             "version": "1.6.4_00"
         },
@@ -589,6 +661,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": true,
@@ -599,7 +674,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "373e01ad920c6bc81347fffdc6896bd2be181b65264ca4c1aef875095cbc3ba4",
+            "sha256": "df098f9a5c4bbaa5e14da88e2fc2b31327e75ee7299ae836362bdbe870b64aa5",
             "type": "release",
             "version": "1.6.2_04"
         },
@@ -613,6 +688,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -623,7 +701,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "f6805e9196c5f8a1bc5f8607458a5d483381d71d5d4c902ee86065342c9f2876",
+            "sha256": "b78557f2c2c94f452828efaf80e29d00488853e33e1993a4db4e350b3b43860d",
             "type": "release",
             "version": "1.6.2_03"
         },
@@ -637,6 +715,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -647,7 +728,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "0df0471b6d4257f5a67faf951d8d58a684120a17cda4dc8249d33a8a10f3c020",
+            "sha256": "4c0ed9b8ffb1780397dee036294fa5d4d06354cf6f9b0ad7328a6eccc40b2ce6",
             "type": "release",
             "version": "1.6.2_02"
         },
@@ -661,6 +742,9 @@
                 },
                 {
                     "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
                 }
             ],
             "recommended": false,
@@ -671,7 +755,7 @@
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "afad2aaef3664d99fe62a06e4efa63172279067099c564a458770def4a27cc99",
+            "sha256": "807af9a3f4194dcb94ef481bbc00473ceb1dd1e07bbfb348d327ee69abe7f13e",
             "type": "release",
             "version": "1.6.2_01"
         }
