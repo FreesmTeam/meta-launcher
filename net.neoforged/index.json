@@ -22,6 +22,66 @@
                 }
             ],
             "recommended": false,
+            "releaseTime": "2026-12-26T17:18:09.361973+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "92a73fe95573c980371108d47c7a368b63453591a774209640c28d5fdcf4bd28",
+            "type": "beta",
+            "version": "26.4.1.7-beta"
+        },
+        {
+            "conflicts": [
+                {
+                    "uid": "net.minecraftforge"
+                },
+                {
+                    "uid": "net.fabricmc.fabric-loader"
+                },
+                {
+                    "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
+                }
+            ],
+            "recommended": false,
+            "releaseTime": "2026-12-26T17:12:27.655350+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "ca420b4b4f653bc57af4dc961b92a5e6a7f095aba8956c8daceae43c3138c295",
+            "type": "beta",
+            "version": "26.4.1.6-beta"
+        },
+        {
+            "conflicts": [
+                {
+                    "uid": "net.minecraftforge"
+                },
+                {
+                    "uid": "net.fabricmc.fabric-loader"
+                },
+                {
+                    "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "com.cleanroommc.cleanroom"
+                }
+            ],
+            "recommended": false,
             "releaseTime": "2026-12-21T23:21:44.325991+00:00",
             "requires": [
                 {
